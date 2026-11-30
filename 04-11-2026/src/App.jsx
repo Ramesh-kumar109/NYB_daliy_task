@@ -754,6 +754,15 @@ import Product_Flitering from "./27-11-2026/UseMemo()/Product_Flitering";
 import React_Callback from "./27-11-2026/React_Callback()/React_Callback";
 import Child from "./27-11-2026/React_Callback()/Child";
 import Usememo_Without from "./27-11-2026/UseMemo()/useMemo_without";
+import Functional_Components from "./30-11-2026/React_Fundamentals/Components/Functional_Components/Functional_Components";
+import Welcome from "./30-11-2026/React_Fundamentals/Components/Class_Components/Class_Components";
+import Jsx_Button from "./30-11-2026/React_Fundamentals/JSX/Jsx_Button";
+import Props from "./30-11-2026/React_Fundamentals/Props/Props";
+import Destructuring_Props from "./30-11-2026/React_Fundamentals/Props/Destructuring_Props";
+import Adding_Count from "./30-11-2026/React_Fundamentals/State/Adding_Count";
+import Student_1 from "./30-11-2026/React_Fundamentals/Parent_and_Child_communication/Parent_to_Child_Communication/Student_1";
+import Staff from "./30-11-2026/React_Fundamentals/Parent_and_Child_communication/Child_to_Parent_Communication/Staff";
+import Principal from "./30-11-2026/React_Fundamentals/Parent_and_Child_communication/Child_to_Child_communication/Principal";
 
 
 
@@ -820,7 +829,7 @@ function App() {
        <Route path="/EnhancedDetail" element={< EnhancedDetail name="Ramesh"/>}/>
        <Route path="/ManagedData" element={<ManagedData/>}/>
        <Route path="/StoreData_HOC" element={<StoreData_HOC/>}/> */}
-       <Route path="/Fragemnet" element={<Fragemnet />}/>
+       {/* <Route path="/Fragemnet" element={<Fragemnet />}/>
        <Route path="Without_Fragment" element={<Without_Fragment/>}/>
        <Route path="Manage" element={<Manage/>}/>
        <Route path="Custom_Hook" element={<Custom_Hook/>}/>
@@ -837,7 +846,20 @@ function App() {
       <Route path="Product_Flitering" element={<Product_Flitering/>}/>
       <Route path="React_Callback" element={<React_Callback/>}/>
       <Route path="Child" element={<Child/>}/>
-      <Route path="Usememo_Without" element={<Usememo_Without/>}/>
+      <Route path="Usememo_Without" element={<Usememo_Without/>}/> */}
+
+      <Route path="Functional_Components" element={<Functional_Components/>}/>
+      <Route path="/Welcome" element={<Welcome/>}/>
+      <Route path="/Jsx_Button" element={<Jsx_Button/>}/>
+      {/* <Route path="/Props" element={<Props  name="Ramesh" age="25" Email="rameshcs123@gmail.com" Course="React" />}/> */}
+      <Route path="/Props" element={<Props name="Kumar" age="26" Email="kumarcs123@gmail.com" Course="Java" />}/>
+      <Route path="/Destructuring_Props" element={<Destructuring_Props name="Ramesh" age={26} email="ramesh@123gmail.com" Department="BE(CSE)" contact="123467890" passedout={2026}/>}/>
+      <Route path="Adding_Count" element={<Adding_Count/>}/>
+
+      <Route path="Student_1" element={<Student_1 name="Ramesh" Age={26} Company="NYB-infotech Pvt"/>}/>
+      <Route path="/Staff" element={<Staff/>}/>
+      <Route path="/Principal" element={<Principal/>}/>
+
       </Routes>
       </BrowserRouter>
   )
