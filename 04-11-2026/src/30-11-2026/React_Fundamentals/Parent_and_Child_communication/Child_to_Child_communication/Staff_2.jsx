@@ -8,7 +8,7 @@ function Staff_2(props) {
         Role:"Developing Team",
         Company:"TCS"
 
-        })
+        });
     }
   return (
     <div>
@@ -19,4 +19,4 @@ function Staff_2(props) {
   );
 }
 
-export default Staff_2;
+export default Staff_2

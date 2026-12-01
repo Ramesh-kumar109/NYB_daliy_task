@@ -763,7 +763,20 @@ import Adding_Count from "./30-11-2026/React_Fundamentals/State/Adding_Count";
 import Student_1 from "./30-11-2026/React_Fundamentals/Parent_and_Child_communication/Parent_to_Child_Communication/Student_1";
 import Staff from "./30-11-2026/React_Fundamentals/Parent_and_Child_communication/Child_to_Parent_Communication/Staff";
 import Principal from "./30-11-2026/React_Fundamentals/Parent_and_Child_communication/Child_to_Child_communication/Principal";
-
+import IF_else_Statement from "./01-12-2026/Conditional_Rendering/IF_else_Statement/IF_else_Statement";
+import Login_Condition from "./01-12-2026/Conditional_Rendering/IF_else_Statement/Login_Condition";
+import Checkin from "./01-12-2026/Conditional_Rendering/Ternary_Operator_conditional/Checkin";
+import Logical_And from "./01-12-2026/Conditional_Rendering/Logical_AND/Logical_And";
+import Student_Grade from "./01-12-2026/Conditional_Rendering/Switch_Statement/Student_Grade";
+import List_Product from "./01-12-2026/List_Rendering/List_Product";
+import DataManaged from "./01-12-2026/UseState/DataManaged";
+import UseEffect from "./01-12-2026/UseEffect/UseEffect";
+import With_dependency from "./01-12-2026/UseEffect/With_dependency_UseEffect/With_dependency";
+import Without_Dependency from "./01-12-2026/UseEffect/Without_depedency_useEffect/Without_Dependency";
+import Empty_Depden from "./01-12-2026/UseEffect/Empty_Dependency/Empty_Depden";
+import GetData from "./01-12-2026/API_Calls/API_Handling/GetData";
+import Post from "./01-12-2026/API_Calls/API_Handling/Post";
+import PUT_Data from "./01-12-2026/API_Calls/API_Handling/PUT_Data";
 
 
 
@@ -847,19 +860,35 @@ function App() {
       <Route path="React_Callback" element={<React_Callback/>}/>
       <Route path="Child" element={<Child/>}/>
       <Route path="Usememo_Without" element={<Usememo_Without/>}/> */}
-
-      <Route path="Functional_Components" element={<Functional_Components/>}/>
+       
+       {/* 30-11-2026 */}
+       {/* <Route path="Functional_Components" element={<Functional_Components/>}/>
       <Route path="/Welcome" element={<Welcome/>}/>
       <Route path="/Jsx_Button" element={<Jsx_Button/>}/>
-      {/* <Route path="/Props" element={<Props  name="Ramesh" age="25" Email="rameshcs123@gmail.com" Course="React" />}/> */}
-      <Route path="/Props" element={<Props name="Kumar" age="26" Email="kumarcs123@gmail.com" Course="Java" />}/>
+       <Route path="/Props" element={<Props  name="Ramesh" age="25" Email="rameshcs123@gmail.com" Course="React" />}/> */}
+      {/* <Route path="/Props" element={<Props name="Kumar" age="26" Email="kumarcs123@gmail.com" Course="Java" />}/>
       <Route path="/Destructuring_Props" element={<Destructuring_Props name="Ramesh" age={26} email="ramesh@123gmail.com" Department="BE(CSE)" contact="123467890" passedout={2026}/>}/>
       <Route path="Adding_Count" element={<Adding_Count/>}/>
 
       <Route path="Student_1" element={<Student_1 name="Ramesh" Age={26} Company="NYB-infotech Pvt"/>}/>
       <Route path="/Staff" element={<Staff/>}/>
-      <Route path="/Principal" element={<Principal/>}/>
+      <Route path="/Principal" element={<Principal/>}/> */}
 
+      {/* 01-12-2026 */}
+        <Route path="/IF_else_Statement" element={<IF_else_Statement/>}/>
+        <Route path="/Login_Condition" element={<Login_Condition/>}/>
+        <Route path="/Checkin" element={<Checkin/>}/>
+        <Route path="/Logical_And" element={<Logical_And/>}/>
+        <Route path="Student_Grade" element={<Student_Grade/>}/>
+        <Route path="/List_Product" element={<List_Product/>}/>
+        <Route path="/DataManaged" element={<DataManaged />}/>
+        <Route path="/UseEffect" element={<UseEffect/>}/>
+        <Route path="/With_dependency" element={<With_dependency/>}/>
+        <Route path="/Without_Dependency" element={<Without_Dependency/>}/>
+        <Route path="Empty_Depden" element={<Empty_Depden/>}/>
+        <Route path="/GetData" element={<GetData />}/>
+        <Route path="/Post" element={<Post/>}/>
+        <Route path="/PUT_Data" element={<PUT_Data/>}/>
       </Routes>
       </BrowserRouter>
   )
