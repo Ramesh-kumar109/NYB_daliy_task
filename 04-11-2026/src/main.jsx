@@ -1,13 +1,13 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-//import './index.css'
-import App from './App.jsx'
+// import { StrictMode } from 'react'
+// import { createRoot } from 'react-dom/client'
+// //import './index.css'
+// import App from './App.jsx'
 
-createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-)
+// createRoot(document.getElementById('root')).render(
+//   <StrictMode>
+//     <App />
+//   </StrictMode>,
+// )
 
 // import ReactDom from "react-dom/client";
 // import App from "./App.jsx";
@@ -56,3 +56,20 @@ createRoot(document.getElementById('root')).render(
 //     <App />
 //   </React.StrictMode>
 // );
+
+
+// redux Method using step:4
+
+//import { StrictMode } from 'react'
+import React from "react"
+import { createRoot } from 'react-dom/client'
+//import './index.css'
+import App from './App.jsx'
+import { Provider } from 'react-redux'
+import Store from "./03-12-2026/Redux_Topics/Redux/Redux_Store_Data.jsx"
+
+createRoot(document.getElementById('root')).render(
+  <Provider store={Store}>
+    <App />
+  </Provider>
+)

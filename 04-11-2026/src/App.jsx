@@ -777,6 +777,13 @@ import Empty_Depden from "./01-12-2026/UseEffect/Empty_Dependency/Empty_Depden";
 import GetData from "./01-12-2026/API_Calls/API_Handling/GetData";
 import Post from "./01-12-2026/API_Calls/API_Handling/Post";
 import PUT_Data from "./01-12-2026/API_Calls/API_Handling/PUT_Data";
+import Patch from "./03-12-2026/API_Calls/Patch";
+import Delete from "./03-12-2026/API_Calls/Delete";
+import Useref_Focus from "./03-12-2026/UseRef/Useref_Focus";
+import ManageInformation from "./03-12-2026/Context_API/ContextAPI_method/ManageInformation";
+import Managed_Datas from "./03-12-2026/Context_API/Cart_Product/Managed_Datas"
+import UseReducer from "./03-12-2026/UseReducer/UseReducer";
+import ShareData from "./03-12-2026/Redux_Topics/Redux/ShareData";
 
 
 
@@ -792,6 +799,7 @@ function App() {
       <Link to="/Home">HomePage </Link>{"|"} 
       <Link to="/AboutPage">AboutPage </Link>{"|"}
       <Link to="/CounterPage">CounterPage </Link>{"|"} */}
+      
       <Routes>
         {/* <Route path="/Dashboard" element={<Dashboard/>}/>
         <Route path="/Home" element={<Home/>}/>
@@ -875,7 +883,7 @@ function App() {
       <Route path="/Principal" element={<Principal/>}/> */}
 
       {/* 01-12-2026 */}
-        <Route path="/IF_else_Statement" element={<IF_else_Statement/>}/>
+        {/* <Route path="/IF_else_Statement" element={<IF_else_Statement/>}/>
         <Route path="/Login_Condition" element={<Login_Condition/>}/>
         <Route path="/Checkin" element={<Checkin/>}/>
         <Route path="/Logical_And" element={<Logical_And/>}/>
@@ -888,7 +896,18 @@ function App() {
         <Route path="Empty_Depden" element={<Empty_Depden/>}/>
         <Route path="/GetData" element={<GetData />}/>
         <Route path="/Post" element={<Post/>}/>
-        <Route path="/PUT_Data" element={<PUT_Data/>}/>
+        <Route path="/PUT_Data" element={<PUT_Data/>}/> */}
+
+        {/* 03-12-2026 */}
+
+        <Route path="/Patch" element={<Patch/>}/>
+        <Route path="/Delete" element={<Delete/>}/>
+        <Route path="/Useref_Focus" element={<Useref_Focus/>}/>
+        <Route path="/ManageInformation" element={<ManageInformation/>}/>
+        <Route path="/Managed_Datas" element={<Managed_Datas/>}/>
+        <Route path="/UseReducer" element={<UseReducer/>}/>
+        <Route path="/ShareData" element={<ShareData/>}/>
+        
       </Routes>
       </BrowserRouter>
   )

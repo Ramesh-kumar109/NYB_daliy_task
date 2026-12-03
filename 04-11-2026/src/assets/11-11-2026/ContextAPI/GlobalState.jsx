@@ -12,4 +12,4 @@ function GlobalState() {
   )
 }
 
-export default GlobalState
+export default GlobalState;
