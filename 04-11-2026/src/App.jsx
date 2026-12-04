@@ -784,6 +784,13 @@ import ManageInformation from "./03-12-2026/Context_API/ContextAPI_method/Manage
 import Managed_Datas from "./03-12-2026/Context_API/Cart_Product/Managed_Datas"
 import UseReducer from "./03-12-2026/UseReducer/UseReducer";
 import ShareData from "./03-12-2026/Redux_Topics/Redux/ShareData";
+import Parent_without_reactmemo from "./04-12-2026/Perform_Optimization/React.memo() method/Without_React.memo()/Parent_without_reactmemo";
+import Parent_with_Reactmemo from "./04-12-2026/Perform_Optimization/React.memo() method/With_React.memo() method/Parent_with_Reactmemo";
+import Product_Data from "./04-12-2026/Perform_Optimization/usememo() method/Product_Data";
+import UseCallback_Method from "./04-12-2026/Perform_Optimization/useCallBack()method/UseCallback_Method";
+import Parent_method from "./04-12-2026/Perform_Optimization/useCallBack()method/React_memo_&_use_callback/Parent_method";
+import User_Custom_Hooks from "./04-12-2026/Perform_Optimization/Custom_Hooks/UseFetch_API/User_Custom_Hooks";
+import UserForm_Hooks from "./04-12-2026/Perform_Optimization/Custom_Hooks/UseForm_method/UserForm_Hooks";
 
 
 
@@ -900,17 +907,29 @@ function App() {
 
         {/* 03-12-2026 */}
 
-        <Route path="/Patch" element={<Patch/>}/>
+        {/* <Route path="/Patch" element={<Patch/>}/>
         <Route path="/Delete" element={<Delete/>}/>
         <Route path="/Useref_Focus" element={<Useref_Focus/>}/>
         <Route path="/ManageInformation" element={<ManageInformation/>}/>
         <Route path="/Managed_Datas" element={<Managed_Datas/>}/>
         <Route path="/UseReducer" element={<UseReducer/>}/>
         <Route path="/ShareData" element={<ShareData/>}/>
+         */}
+
+
+         {/* 04-12-2026 */}
+
+         <Route path="/Parent_without_reactmemo" element={<Parent_without_reactmemo/>}/>
+         <Route path="/Parent_with_Reactmemo" element={<Parent_with_Reactmemo/>}/>
+         <Route path="/Product_Data" element={<Product_Data/>}/>
+         <Route path="/UseCallback_Method" element={<UseCallback_Method/>}/>
+         <Route path="/Parent_method" element={<Parent_method/>}/>
+         <Route path="/User_Custom_Hooks" element={<User_Custom_Hooks/>}/>
+         <Route path="/UserForm_Hooks" element={<UserForm_Hooks/>}/>
         
       </Routes>
       </BrowserRouter>
   )
 }
 
-export default App
+export default App;
