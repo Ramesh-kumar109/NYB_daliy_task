@@ -1,934 +1,991 @@
 
 
 
-// // import { useState } from 'react'
-// // import API from "./assets/API/Curd"
-// // import Read from './assets/API/Read'
-// // import Update from './assets/API/Update'
-// // import Delete from "./assets/API/Delete"
-// // import SearchAPi from "./assets/Search and Fliter/SearchAPI"
-// // import ClientsideFliter from './assets/Search and Fliter/ClientsideFliter'
-// // import Sorting from './assets/Search and Fliter/Sorting'
-// // import DynamicRendering from './assets/Search and Fliter/DynamicRendering'
-// // import ContextApi from './05-11-2026/ContextApi'
-// // import UseProvider from './05-11-2026/UseProvider'
+// // // import { useState } from 'react'
+// // // import API from "./assets/API/Curd"
+// // // import Read from './assets/API/Read'
+// // // import Update from './assets/API/Update'
+// // // import Delete from "./assets/API/Delete"
+// // // import SearchAPi from "./assets/Search and Fliter/SearchAPI"
+// // // import ClientsideFliter from './assets/Search and Fliter/ClientsideFliter'
+// // // import Sorting from './assets/Search and Fliter/Sorting'
+// // // import DynamicRendering from './assets/Search and Fliter/DynamicRendering'
+// // // import ContextApi from './05-11-2026/ContextApi'
+// // // import UseProvider from './05-11-2026/UseProvider'
 
-// import { BrowserRouter, Routes, Route,Link } from "react-router-dom";
-// // import Home from "./assets/React_Router/Home";
-// // import About from "./assets/React_Router/About";
-// // import Contact from "./assets/React_Router/Contact";
+// // import { BrowserRouter, Routes, Route,Link } from "react-router-dom";
+// // // import Home from "./assets/React_Router/Home";
+// // // import About from "./assets/React_Router/About";
+// // // import Contact from "./assets/React_Router/Contact";
+// // // function App() {
+
+
+// // //   return (
+// // //     <>
+// // //       <API />
+// // //       <Read />
+// // //       <Update />
+// // //       <Delete/>
+// // //       < SearchAPi/>
+// // //       < ClientsideFliter/>
+// // //       < Sorting/>
+// // //       < DynamicRendering/>
+// // //       < ContextApi/>
+// // //       < UseProvider/>
+// // //     </>
+// // //   )
+// // // }
+
+// // // export default App
+
+// // // function App() {
+// // //   return (
+// // //     <BrowserRouter>
+// // //       <nav>
+// // //         <Link to="./Home">Home</Link>|
+// // //         <Link to="./About">About</Link>|
+// // //         <Link to="./Contact">Contact</Link>|
+// // //       </nav>
+// // //       <Routes>
+// // //         <Route path="/Home" element={<Home />} />
+// // //         <Route path="/About" element={<About />} />
+// // //         <Route path="/Contact" element={<Contact />} />
+// // //       </Routes>
+// // //     </BrowserRouter>
+// // //   );
+// // // }
+// // // export default App;
+// // // function App() {
+// // //   return (
+// // //     <BrowserRouter>
+// // //       <nav>
+// // //         <NavLink to="/Home" ClassName={({isActive})=>isActive?"active":""}>Home</NavLink>{" "}
+// // //         <NavLink to="/About">About</NavLink>{" "}
+// // //         <NavLink to="/Contact">Contact</NavLink>
+// // //       </nav>
+// // //       <Routes>
+// // //         <Route path="/Home" element={<Home />} />
+// // //         <Route path="/About" element={<About />} />
+// // //         <Route path="/Contact" element={<Contact />} />
+// // //       </Routes>
+// // //     </BrowserRouter>
+// // //   );
+// // // }
+// // // export default App;
+
+// // // function App() {
+// // //   return (
+// // //     <BrowserRouter>
+    
+// // //       <Routes>
+// // //         <Route path="/Student/:id/:name" element={<Student />} />
+// // //       </Routes>
+// // //     </BrowserRouter>
+// // //   );
+// // // }
+// // // export default App;
+
+// // // import Home from "./assets/05-11-2026/React_router/Home";
+// // // import About from "./assets/05-11-2026/React_router/About";
+// // // import Contact from "./assets/05-11-2026/React_router/Contact";
+
+// // // function App(){
+// // //   return(
+// // //     <>
+// // //         <BrowserRouter>
+// // //         <Routes>
+// // //            <Route path="/" element={<Navigate to="/Home" />} />
+// // //           <Route path="/Home" element={<Home/>}/>
+// // //           <Route path="/About" element={<About/>}/>
+// // //           <Route path="/Contact" element={<Contact/>}/>
+// // //         </Routes>
+// // //         </BrowserRouter>
+// // //     </>
+// // //   );
+// // // }
+// // // export default App;
+
+// // // import Student from "./assets/05-11-2026/React_router/Student";
+// // // function App(){
+
+// // //   return(
+// // //     <>
+// // //   <BrowserRouter>
+// // //   <Link to="/Student/101/ramesh">Student 101</Link>
+// // //   <br />
+// // //   <Link to="/Student/102/Kumar">Student 102</Link>
+// // //   <Routes>
+// // //     <Route path="/Student/:id/:name" element={<Student />}/>
+// // //   </Routes>
+// // //   </BrowserRouter>
+// // //     </>
+// // //   );
+// // // }
+// // // export default App;
+
+// // import Dashboard from "./assets/05-11-2026/React_router/Dashboard";
+// // import Home from "./assets/05-11-2026/React_router/Home";
+// // import Profile from "./assets/05-11-2026/React_router/Profile";
+// // import Setting from "./assets/05-11-2026/React_router/Setting";
+// // import Page_404 from "./assets/05-11-2026/React_router/Page_404";
+// //  import Student from "./assets/05-11-2026/React_router/Student";
+
+// // function App() {
+// //   return (
+// //       <BrowserRouter>
+// //       <Link to="/">Go to home page</Link>
+// //       <Routes>
+// //         <Route path="/Dashboard" element={<Dashboard/>}/>
+// //         <Route path="/Home" element={<Home/>}/>
+// //         <Route path="/Profile" element={<Profile/>}/>
+// //         <Route path="/Setting" element={<Setting/>}/>
+// //         <Route path ="*" element={<Page_404/>}/>
+// //         <Route path='/CreateSlice' element ={<CreateSlice/>}/>
+// //         <Route path="/Student/:id/:name" element={<Student />}/>
+// //         <Route/>
+
+// //       </Routes>
+// //       </BrowserRouter>
+// //   )
+// // }
+
+// // export default App
+
+
+
+
+// // import React from 'react'
+
+
+
+// // // function App() {
+// // //   const name ={ name: "Kumar" }
+
+// // // function Child({username}) {
+// // //   return (
+// // //     <div>
+// // //         <h2>Child components</h2>
+// // //         <GrandChild username={username}/>
+        
+// // //     </div>
+// // //   )
+// // //     }
+
+// // //   function GrandChild({username}) {
+// // //   return (
+// // //     <div>
+// // //         <h2>GrandChild components</h2>
+// // //         <h2>hi hello my name is: {username.name}</h2>
+// // //     </div>
+// // //   )
+// // //     }
+
+// // //   return (
+// // //     <>
+// // //     <Child username={name}/>
+// // //     </>
+// // //   )
+// // // }
+
+// // // export default App
+
+// // // import User from "./assets/05-11-2026/Context API/Propsdrilling/User"
+// // // import Profile from "./assets/05-11-2026/Context API/Propsdrilling/Profile"
+
+// // // function App() {
+// // //    const  username = "ramesh";
+// // //   return (
+    
+// // //     <div>
+// // //       <User.Provider value={username}>
+// // //         <h1>My application</h1>
+// // //         <Profile/>
+// // //       </User.Provider>
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+// // //  provider
+
+// // // import User from "./assets/05-11-2026/Context API/Propsdrilling/User"
+// // // import Profile from "./assets/05-11-2026/Context API/Propsdrilling/Profile"
+
+// // // function App() {
+// // //    const  username = "ramesh";
+// // //   return (
+    
+// // //     <div>
+// // //       <User.Provider value={username}>
+// // //         <h1>My application</h1>
+// // //         <Profile/>
+// // //       </User.Provider>
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+// // // consumer
+
+// // // import User from "./assets/05-11-2026/Context API/Propsdrilling/User"
+// // // import Profile from "./assets/05-11-2026/Context API/Propsdrilling/Profile"
+// // // function App() {
+// // //   return (
+    
+// // //     <div>
+// // //       <User.Provider value="ramesh">
+// // //         <Profile/>
+// // //       </User.Provider>
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+
+
+// // // import User from "./assets/05-11-2026/Context API/Propsdrilling/User"
+// // // import Profile from "./assets/05-11-2026/Context API/Propsdrilling/Profile"
+// // // function App() {
+// // //   return (
+    
+// // //     <div>
+// // //       <User.Provider value="ramesh">
+// // //         <Profile/>
+// // //       </User.Provider>
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+// // // import {useReducer} from "react"
+
+// // // function ReducerFunction(state, action) {
+// // //   switch (action.type) {
+// // //     case "Increment":
+// // //       return state + 1
+// // //     case "Decrement":
+// // //       return state - 1
+// // //     case "Reset":
+// // //       return 0
+// // //     default:
+// // //       return state
+// // //   }
+// // // }
+
+// // // function App() {
+
+// // //   const [count ,dispatch]=useReducer(ReducerFunction,0);
+
+// // //   return (
+// // //     <div>
+// // //       <h2>count:{count}</h2>
+     
+// // //      <button onClick={()=>{dispatch({type:"Increment"})}}>Increment</button>
+
+// // //      <br />
+// // //      <br />
+// // //      <button onClick={()=>{dispatch({type:"Decrement"})}}>Decrement</button>
+
+// // //      <br />
+// // //      <br />
+// // //      <button onClick={()=>{dispatch({type:"Reset"})}}>Reset</button>
+
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// // // import {useReducer} from "react"
+// // // const initialState={
+// // //     name:"",
+// // //     email:"",
+// // //     age:0
+// // //   }
+// // // function ReducerFunction(state, action) {
+// // //   switch (action.type) {
+// // //     case "Update_name":
+// // //       return {
+// // //         ...state, name: action.payload
+// // //       };
+// // //     case "Update_email":
+// // //       return {
+// // //         ...state, email: action.payload
+// // //       };
+// // //     case "Update_age":
+// // //       return {
+// // //         ...state,age:action.payload
+// // //       };
+
+// // //     case "Reset":
+// // //       return initialState;
+
+// // //     default:
+// // //       return state
+// // //   }
+// // // }
+
+// // // function App() {
+
+// // //   const [state ,dispatch]=useReducer(ReducerFunction,initialState);
+
+// // //   return (
+// // //     <div>
+// // //       <h2>Student Details</h2>
+
+// // //       <input
+// // //           placeholder="Enter your name"
+// // //           value={state.name}
+// // //           onChange={(e)=>{
+// // //             dispatch({
+// // //               type:"Update_name",
+// // //               payload: e.target.value
+// // //             })
+// // //           }}
+// // //       />
+
+// // //       <br /><br />
+
+// // //       <input
+// // //           placeholder="Enter your Email"
+// // //           value={state.email}
+// // //           onChange={(e)=>{
+// // //             dispatch({
+// // //               type:"Update_email",
+// // //               payload: e.target.value
+// // //             })
+// // //           }}
+// // //       />
+
+// // //       <br />
+// // //       <br />
+
+// // //       <input
+// // //           placeholder="Enter your age"
+// // //           value={state.age}
+// // //           onChange={(e)=>{
+// // //             dispatch({
+// // //               type:"Update_age",
+// // //               payload: e.target.value
+// // //             })
+// // //           }}
+// // //       />
+
+
+// // //          <h3> Student Information</h3>
+
+// // //          <p>Name:{state.name}</p>
+// // //          <p>Email:{state.email}</p>
+// // //          <p>age:{state.age}</p>
+
+// // //          <button onClick={()=>dispatch({type:"Reset"})}>Reset</button>
+
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+
+
+// // // import useComponents from './assets/05-11-2026/Custom_Hook/useComponents'
+
+// // // function App() {
+
+// // //   const {count,increment,decrement}=useComponents();
+// // //   return (
+// // //     <div>
+// // //       <h2>count:{count}</h2>
+// // //       <button onClick={increment}>increment</button>
+// // //       <br />
+// // //       <br />
+// // //       <button onClick={decrement}>increment</button>
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+
+// // //  import UseCountertwo from "./assets/05-11-2026/Custom_Hook/useCountertwo";
+// // // function App() {
+// // //   return (
+// // //     <div>
+// // //       <UseCountertwo/>
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+// // // import Form_Handling from './assets/06-11-2026/Custom_Hook/Form_Handling'
+
+// // // function App() {
+
+// // //   return (
+// // //     <div>
+// // //        < Form_Handling/>
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+// // // import UseRef from "./assets/06-11-2026/Advance_React/UseRef";
+
+// // // function App() {
+// // //   return (
+// // //     <div>
+// // //       <UseRef/>
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+
+// // // import Dom_Reference from "./assets/06-11-2026/Advance_React/Dom_Reference";
+
+// // // function App() {
+// // //   return (
+// // //     <div>
+// // //       < Dom_Reference/>
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+
+// // // import Uncontrolled from "./assets/06-11-2026/Advance_React/Uncontrolled";
+// // // import Resuable from "./assets/06-11-2026/Advance_React/Resuable";
+// // // 
+
+// // // function App() {
+// // //   return (
+// // //     <div>
+// // //       <Uncontrolled />
+// // //       <Resuable name="Login"/>
+// // //       <Resuable name="Register"/>
+// // //       <Resuable name="submit"/>
+      
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+
+
+// // // import ComponentCopostion from "./assets/06-11-2026/ComponentCopostion";
+
+// // // function App() {
+// // //   return (
+// // //     <div>
+// // //       < ComponentCopostion >
+// // //       <h2>Student details</h2>
+// // //       <h2>Student :Ramesh</h2>
+// // //       <h2>Course: react</h2>
+// // //       </ComponentCopostion>
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+// // // import ErrorHandling from "./assets/06-11-2026/Advance_React/ErrorHandling";
+
+// // // function App() {
+// // //   return (
+// // //     <ErrorHandling/>
+// // //   )
+// // // }
+
+// // // export default App
+
+
+// // // import UserContext from "./assets/06-11-2026/Context_Api/UserContext";
+// // // import Profile from "./assets/06-11-2026/Context_Api/Profile";
+// // // import Home from "./assets/06-11-2026/Context_Api/Home";
+
+// // // function App() {
+// // //   const username="ramesh";
+// // //   return (
+// // //     <div>
+// // //        <UserContext.Provider value={username}>
+// // //         <Profile/>
+// // //         <Home/>
+// // //        </UserContext.Provider>
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+
+// // // // using props drilling methods
+// // // import Child from './assets/06-11-2026/Context_Api/Child'
+
+// // // function App() {
+// // //   const name ="kumar",email="ramesh@123.com"
+
+// // //   return (
+// // //     <>
+// // //      <Child name={name} email={email} />    
+// // //     </>
+// // //   )
+// // // }
+
+// // // export default App;
+
+
+// // // consumer and provider
+
+
+// // // import SchoolPrincipal from "./assets/06-11-2026/Context_Api/SchoolPrincipal"
+// // // import Staff from "./assets/06-11-2026/Context_Api/Staff";
+
+// // // function App() {
+
+// // //   return (
+// // //     <div>
+// // //     <SchoolPrincipal.Provider value="ramesh">
+// // //       < Staff/>
+
+// // //     </SchoolPrincipal.Provider>
+  
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+
+// // // redux
+
+// // // import {useSelector,useDispatch} from "react-redux"
+
+// // // import {increment,decrement} from"./assets/10-11-2026/Redux/CreateCounter"
+// // // function App() {
+
+// // //   const count =useSelector(
+// // //     (state)=>state.count.count
+// // //   );
+// // //   const dispatch= useDispatch();
+// // //   return (
+// // //     <div>
+// // //           <h1>count:{count}</h1>
+// // //           <button onClick={()=>dispatch(increment())}>Increment</button>
+// // //           <br />
+// // //           <br />
+// // //           <button onClick={()=>dispatch(decrement())}>Decrement</button>
+
+// // //           <button onClick={()=>dispatch(reset())}>Reset</button>
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+
+
+// // // import UserContext from "./assets/11-11-2026/ContextAPI/UserContext";
+// // // import GlobalState from "./assets/11-11-2026/ContextAPI/GlobalState"
+
+// // // function App() {
+// // //   const name="Ramesh"
+// // //   return (
+// // //     <>
+// // // <UserContext.Provider value={name}>
+// // // < GlobalState/>
+// // // </UserContext.Provider>
+// // //     </>
+// // //   )
+// // // }
+
+// // // export default App
+
+// // // Global access te data using useState
+
+// // // import UserContext from './assets/11-11-2026/Globalstate_with _Usestate/UserContext'
+// // // import Home from "./assets/11-11-2026/Globalstate_with _Usestate/Home"
+// // // import {useState} from "react"
+// // // function App() {
+// // //   const [name, setName]=useState("ramesh");
+// // //   return (
+// // //     <div>
+// // //         <UserContext.Provider value={{name,setName}}>
+// // //           <Home/>
+// // //         </UserContext.Provider>
+// // //     </div>
+// // //   )
+// // // }
+
+// // // export default App
+
+
+// // // using consumer
+
+// // // import Principal from "./assets/11-11-2026/Consumer/Principal";
+// // // import Staff from "./assets/11-11-2026/Consumer/Staff";
+// // // function App() {
+
+// // //   const name= "ramesh";
+// // //   return (
+// // //     <>
+// // //        <Principal.Provider value={name}>
+// // //         <Staff/>
+// // //        </Principal.Provider>
+// // //     </>
+// // //   )
+// // // }
+
+// // // export default App
+
+
+
+
+
+// // import { useSelector,useDispatch } from "react-redux";
+// // import {increment,decrement,reset} from "./assets/11-11-2026/Redux and Redux Toolkit/CreateSlice"
 // // function App() {
 
+// //   const count= useSelector((state)=>state.Counter.value);
 
+// //   const dispatch =useDispatch();
 // //   return (
 // //     <>
-// //       <API />
-// //       <Read />
-// //       <Update />
-// //       <Delete/>
-// //       < SearchAPi/>
-// //       < ClientsideFliter/>
-// //       < Sorting/>
-// //       < DynamicRendering/>
-// //       < ContextApi/>
-// //       < UseProvider/>
+// //        <h2>count:{count}</h2>
+
+// //       <button onClick={() => dispatch(increment())}>Increment</button>
+// //        <br />
+// //        <br />
+// //       <button onClick={() => dispatch(decrement())}>Decrement</button>
+
+// //       <br/>
+
+// //       <button onclick={()=>dispatch(reset())}>Reset</button>
 // //     </>
 // //   )
 // // }
 
 // // export default App
 
-// // function App() {
-// //   return (
-// //     <BrowserRouter>
-// //       <nav>
-// //         <Link to="./Home">Home</Link>|
-// //         <Link to="./About">About</Link>|
-// //         <Link to="./Contact">Contact</Link>|
-// //       </nav>
-// //       <Routes>
-// //         <Route path="/Home" element={<Home />} />
-// //         <Route path="/About" element={<About />} />
-// //         <Route path="/Contact" element={<Contact />} />
-// //       </Routes>
-// //     </BrowserRouter>
-// //   );
-// // }
-// // export default App;
-// // function App() {
-// //   return (
-// //     <BrowserRouter>
-// //       <nav>
-// //         <NavLink to="/Home" ClassName={({isActive})=>isActive?"active":""}>Home</NavLink>{" "}
-// //         <NavLink to="/About">About</NavLink>{" "}
-// //         <NavLink to="/Contact">Contact</NavLink>
-// //       </nav>
-// //       <Routes>
-// //         <Route path="/Home" element={<Home />} />
-// //         <Route path="/About" element={<About />} />
-// //         <Route path="/Contact" element={<Contact />} />
-// //       </Routes>
-// //     </BrowserRouter>
-// //   );
-// // }
-// // export default App;
 
-// // function App() {
-// //   return (
-// //     <BrowserRouter>
-    
-// //       <Routes>
-// //         <Route path="/Student/:id/:name" element={<Student />} />
-// //       </Routes>
-// //     </BrowserRouter>
-// //   );
-// // }
-// // export default App;
-
+// import { lazy, Suspense } from "react";
+// import { BrowserRouter, Routes, Route,Link, Router } from "react-router-dom";
+// // import Dashboard from "./assets/05-11-2026/React_router/Dashboard";
 // // import Home from "./assets/05-11-2026/React_router/Home";
-// // import About from "./assets/05-11-2026/React_router/About";
-// // import Contact from "./assets/05-11-2026/React_router/Contact";
+// // import Profile from "./assets/05-11-2026/React_router/Profile";
+// // import Setting from "./assets/05-11-2026/React_router/Setting";
+// // import Page_404 from "./assets/05-11-2026/React_router/Page_404";
+// //  import Student from "./assets/05-11-2026/React_router/Student";
+// // import Home1 from "./assets/11-11-2026/Redux and Redux Toolkit/Home1";
+// // import Profile1 from "./assets/11-11-2026/Redux and Redux Toolkit/Profile1";
+// // import AccessHome from "./assets/11-11-2026/Redux/AccessHome"
+// // import Accessprofile from "./assets/11-11-2026/Redux/Accessprofile"
+// // import AccessPerson from "./12-11-2026/Redux/AccessPerson";
+// // import Homepage from "./12-11-2026/Pages/Homepage";
+// // import AboutPage from "./12-11-2026/Pages/AboutPage";
+// // import CounterPage from "./12-11-2026/Pages/CounterPage";
+// import GetMethod from "./assets/12-11-2026/API fundamentals/GetMethod"
+// import PostMethod from "./assets/12-11-2026/API fundamentals/PostMethod";
+// import Login from "./16-11-2026/Conditional_Rendering_React/Login";
+// import DashBoard from "./16-11-2026/Conditional_Rendering_React/DashBoard";
+// import Task from "./16-11-2026/Project/Task";
+// import UseEffect_with_dependency from "./18-11-2026/UseEffect_Hooks/UseEffect_with_dependency";
+// import UseEffect_without_dependency from "./18-11-2026/UseEffect_Hooks/UseEffect_without_dependency";
+// import UseEffect_Empty_dependency from "./18-11-2026/UseEffect_Hooks/UseEffect_Empty_dependency";
+// import CleanupInterval from "./18-11-2026/UseEffect_Hooks/CleanupInterval";
+// import Api_Cancel_Request from "./18-11-2026/UseEffect_Hooks/Api_Cancel_Request";
+// import GET_Method from "./18-11-2026/API/GET_Method";
+// import POST_Method from "./18-11-2026/API/POST_Method";
+// import PUT_Method from "./18-11-2026/API/PUT_Method";
+// import DELETE_Method from "./18-11-2026/API/DELETE_Method";
+// import PATCH_Method from "./18-11-2026/API/PATCH_Method";
+// import PATCH_Axios_Method from "./18-11-2026/API/PATCH_Axios_Method";
+// import Controlled_Component from "./19-11-2026/Controlled_compoenets/Controlled_Component";
+// import Multiple_Controlled_Components from "./19-11-2026/Controlled_compoenets/Multiple_Controlled_Components";
+// import Uncontrolled_Components from "./19-11-2026/Uncontrolled_Components/Uncontrolled_Components";
+// import Multiple_Uncontrolled_Components from "./19-11-2026/Uncontrolled_Components/Multiple_Uncontrolled_Components";
+// import Text_Field from "./23-11-2026/Dynamic_Form_Handling/Text_Field";
+// import Task1 from "./23-11-2026_Task/Task1";
+// import Task2 from "./23-11-2026_Task/Task2";
+// import Dynamic_Text_field from "./23-11-2026/Dynamic_Form_Handling/Dynamic_Text_field";
+// import Text_Area from "./23-11-2026/Dynamic_Form_Handling/Text_Area";
+// import DroupDown from "./23-11-2026/Dynamic_Form_Handling/DroupDown";
+// import RadioButton from "./23-11-2026/Dynamic_Form_Handling/RadioButton";
+// import CheckBox from "./23-11-2026/Dynamic_Form_Handling/CheckBox";
+// import FileInput from "./23-11-2026/Dynamic_Form_Handling/FileInput";
+// import Student_Form from "./23-11-2026/Dynamic_Form_Handling/Assessment/Student_Form";
+// import HOC from "./24-11-2026/Highter_order_components/HOC";
+// import EnhancedDetail from "./24-11-2026/Highter_order_components/HOC_Pops";
+// import ManagedData from "./24-11-2026/Creating_ HOC/ManagedData";
+// import StoreData_HOC from "./24-11-2026/Authentication_HOC/StoreData_HOC";
+// import Fragemnet from "./26-11-2026/Fragment/Fragemnet";
+// import Without_Fragment from "./26-11-2026/Fragment/Without_Fragment";
+// import Manage from "./26-11-2026/Fragment/Manage";
+// import Custom_Hook from "./26-11-2026/Custom_Hooks/Custom_Hook";
+// import Manages from "./26-11-2026/Custom_Hooks/useFetch/Manages";
+// import MaintainData from "./26-11-2026/HOC_components/HOC/MaintainData";
+// import Enhancedata from "./26-11-2026/HOC_components/HOC_Props/UserData";
+// import DashBoardinformation from "./26-11-2026/HOC_components/Authentication/DashBoardinformation";
+// import UserDetails from "./26-11-2026/HOC_components/Loading_HOC/UserDetails";
+// import ParentComponents from "./27-11-2026/PureComponents/ParentComponents";
+// import Child_Components from "./27-11-2026/React_Memo()/Without_Uisng_React_Memo/Child_Components";
+// import Child_Component from "./27-11-2026/React_Memo()/With_using_ReactMemo/Child_componnet";
+// import UserProfile from "./27-11-2026/React_Memo()/Real_Time_Profie/UserProfile";
+// import Calculating_Number from "./27-11-2026/UseMemo()/Calculating_Number";
+// import Product_Flitering from "./27-11-2026/UseMemo()/Product_Flitering";
+// import React_Callback from "./27-11-2026/React_Callback()/React_Callback";
+// import Child from "./27-11-2026/React_Callback()/Child";
+// import Usememo_Without from "./27-11-2026/UseMemo()/useMemo_without";
+// import Functional_Components from "./30-11-2026/React_Fundamentals/Components/Functional_Components/Functional_Components";
+// import Welcome from "./30-11-2026/React_Fundamentals/Components/Class_Components/Class_Components";
+// import Jsx_Button from "./30-11-2026/React_Fundamentals/JSX/Jsx_Button";
+// import Props from "./30-11-2026/React_Fundamentals/Props/Props";
+// import Destructuring_Props from "./30-11-2026/React_Fundamentals/Props/Destructuring_Props";
+// import Adding_Count from "./30-11-2026/React_Fundamentals/State/Adding_Count";
+// import Student_1 from "./30-11-2026/React_Fundamentals/Parent_and_Child_communication/Parent_to_Child_Communication/Student_1";
+// import Staff from "./30-11-2026/React_Fundamentals/Parent_and_Child_communication/Child_to_Parent_Communication/Staff";
+// import Principal from "./30-11-2026/React_Fundamentals/Parent_and_Child_communication/Child_to_Child_communication/Principal";
+// import IF_else_Statement from "./01-12-2026/Conditional_Rendering/IF_else_Statement/IF_else_Statement";
+// import Login_Condition from "./01-12-2026/Conditional_Rendering/IF_else_Statement/Login_Condition";
+// import Checkin from "./01-12-2026/Conditional_Rendering/Ternary_Operator_conditional/Checkin";
+// import Logical_And from "./01-12-2026/Conditional_Rendering/Logical_AND/Logical_And";
+// import Student_Grade from "./01-12-2026/Conditional_Rendering/Switch_Statement/Student_Grade";
+// import List_Product from "./01-12-2026/List_Rendering/List_Product";
+// import DataManaged from "./01-12-2026/UseState/DataManaged";
+// import UseEffect from "./01-12-2026/UseEffect/UseEffect";
+// import With_dependency from "./01-12-2026/UseEffect/With_dependency_UseEffect/With_dependency";
+// import Without_Dependency from "./01-12-2026/UseEffect/Without_depedency_useEffect/Without_Dependency";
+// import Empty_Depden from "./01-12-2026/UseEffect/Empty_Dependency/Empty_Depden";
+// import GetData from "./01-12-2026/API_Calls/API_Handling/GetData";
+// import Post from "./01-12-2026/API_Calls/API_Handling/Post";
+// import PUT_Data from "./01-12-2026/API_Calls/API_Handling/PUT_Data";
+// import Patch from "./03-12-2026/API_Calls/Patch";
+// import Delete from "./03-12-2026/API_Calls/Delete";
+// import Useref_Focus from "./03-12-2026/UseRef/Useref_Focus";
+// import ManageInformation from "./03-12-2026/Context_API/ContextAPI_method/ManageInformation";
+// import Managed_Datas from "./03-12-2026/Context_API/Cart_Product/Managed_Datas"
+// import UseReducer from "./03-12-2026/UseReducer/UseReducer";
+// import ShareData from "./03-12-2026/Redux_Topics/Redux/ShareData";
+// import Parent_without_reactmemo from "./04-12-2026/Perform_Optimization/React.memo() method/Without_React.memo()/Parent_without_reactmemo";
+// import Parent_with_Reactmemo from "./04-12-2026/Perform_Optimization/React.memo() method/With_React.memo() method/Parent_with_Reactmemo";
+// import Product_Data from "./04-12-2026/Perform_Optimization/usememo() method/Product_Data";
+// import UseCallback_Method from "./04-12-2026/Perform_Optimization/useCallBack()method/UseCallback_Method";
+// import Parent_method from "./04-12-2026/Perform_Optimization/useCallBack()method/React_memo_&_use_callback/Parent_method";
+// import User_Custom_Hooks from "./04-12-2026/Perform_Optimization/Custom_Hooks/UseFetch_API/User_Custom_Hooks";
+// import UserForm_Hooks from "./04-12-2026/Perform_Optimization/Custom_Hooks/UseForm_method/UserForm_Hooks";
+// import Lazy_Loading from "./07-12-2026/Lazy_Loading/Lazy_Loading";
 
-// // function App(){
-// //   return(
-// //     <>
-// //         <BrowserRouter>
-// //         <Routes>
-// //            <Route path="/" element={<Navigate to="/Home" />} />
-// //           <Route path="/Home" element={<Home/>}/>
-// //           <Route path="/About" element={<About/>}/>
-// //           <Route path="/Contact" element={<Contact/>}/>
-// //         </Routes>
-// //         </BrowserRouter>
-// //     </>
-// //   );
-// // }
-// // export default App;
 
-// // import Student from "./assets/05-11-2026/React_router/Student";
-// // function App(){
 
-// //   return(
-// //     <>
-// //   <BrowserRouter>
-// //   <Link to="/Student/101/ramesh">Student 101</Link>
-// //   <br />
-// //   <Link to="/Student/102/Kumar">Student 102</Link>
-// //   <Routes>
-// //     <Route path="/Student/:id/:name" element={<Student />}/>
-// //   </Routes>
-// //   </BrowserRouter>
-// //     </>
-// //   );
-// // }
-// // export default App;
 
-// import Dashboard from "./assets/05-11-2026/React_router/Dashboard";
-// import Home from "./assets/05-11-2026/React_router/Home";
-// import Profile from "./assets/05-11-2026/React_router/Profile";
-// import Setting from "./assets/05-11-2026/React_router/Setting";
-// import Page_404 from "./assets/05-11-2026/React_router/Page_404";
-//  import Student from "./assets/05-11-2026/React_router/Student";
+
+
+
+
 
 // function App() {
 //   return (
 //       <BrowserRouter>
-//       <Link to="/">Go to home page</Link>
+//       {/* <Link to="/">Go to home page</Link>
+//       <Link to="/Home">HomePage </Link>{"|"} 
+//       <Link to="/AboutPage">AboutPage </Link>{"|"}
+//       <Link to="/CounterPage">CounterPage </Link>{"|"} */}
+      
 //       <Routes>
-//         <Route path="/Dashboard" element={<Dashboard/>}/>
+//         {/* <Route path="/Dashboard" element={<Dashboard/>}/>
 //         <Route path="/Home" element={<Home/>}/>
 //         <Route path="/Profile" element={<Profile/>}/>
 //         <Route path="/Setting" element={<Setting/>}/>
 //         <Route path ="*" element={<Page_404/>}/>
-//         <Route path='/CreateSlice' element ={<CreateSlice/>}/>
+//         <Route path='/Home1' element ={<Home1/>}/>
+//         <Route path="/Profile" element ={< Profile1/>}/>
 //         <Route path="/Student/:id/:name" element={<Student />}/>
-//         <Route/>
+//         <Route path="/AccessHome" element ={<AccessHome/>}/>
+//         <Route path="/Accessprofile" element ={<Accessprofile/>}/>
+//         <Route path="./" element={< AccessPerson/>}/>
 
+//         <Route path="/HomePage" element={<Homepage />} />
+//         <Route path="/AboutPage" element={<AboutPage />} />
+//         <Route path="/CounterPage" element={<CounterPage />}/> */}
+//         {/* <Route path="/GetMethod"element={<GetMethod />} />
+//         <Route path="/PostMethod"element={<PostMethod />} /> */}
+//         {/* <Route path="/Login" element={<Login />}/> */}
+//         {/* <Route path="/DashBoard" element ={<DashBoard/>}/>
+//         <Route path="/Task" element={< Task/>}/>
+//         <Route path="/UseEffect_with_dependency" element ={<UseEffect_with_dependency />} />
+//         <Route path="/UseEffect_without_dependency" element={<UseEffect_without_dependency/>}/>
+//         <Route path="UseEffect_Empty_dependency" element={<UseEffect_Empty_dependency/>}/>
+//         <Route path="/CleanupInterval" element={<CleanupInterval />}/>
+//         <Route path="Api_Cancel_Request" element={<Api_Cancel_Request/>}/>
+//         <Route path="/GET_Method" element={<GET_Method/>} />
+//         <Route  path="/POST_Method" element ={<POST_Method/>}/>
+//         <Route path="/PUT_Method" element={<PUT_Method/>}/>
+//         <Route path="/DELETE_Method" element={<DELETE_Method/>}/>
+//         <Route path="/PATCH_Method" element={<PATCH_Method/>}/>
+//         <Route path="/PATCH_Axios_Method" element={<PATCH_Axios_Method/>}/>
+//         <Route path="/Controlled_Component" element={<Controlled_Component/>}/>
+//         <Route path="/Multiple_Controlled_Components" element={<Multiple_Controlled_Components/>} />
+//         <Route path="/Uncontrolled_Components" element={<Uncontrolled_Components/>}/>
+//         <Route path="/Multiple_Uncontrolled_Components" element={<Multiple_Uncontrolled_Components/>}/>
+//         <Route path="/Text_Field" element={<Text_Field/>}/>
+//         <Route path="/Task1" element={<Task1/>}/>
+//         <Route path="/Task2" element ={<Task2/>}/>
+//         <Route path="/Dynamic_Text_field" element={<Dynamic_Text_field/>}/>
+//         <Route path="/Text_Area" element={<Text_Area/>}/>
+//         <Route path="/Droupdown" element={<DroupDown/>}/>
+//         <Route path="/RadioButton" element={<RadioButton/>}/>
+//         <Route path="/CheckBox" element ={<CheckBox/>}/>
+//         <Route path="/FileInput" element ={<FileInput/>}/>
+//         <Route path="/Student_Form" element={<Student_Form/>}/>
+//         <Route path="/HOC" element={<HOC />} />
+//        <Route path="/EnhancedDetail" element={< EnhancedDetail name="Ramesh"/>}/>
+//        <Route path="/ManagedData" element={<ManagedData/>}/>
+//        <Route path="/StoreData_HOC" element={<StoreData_HOC/>}/> */}
+//        {/* <Route path="/Fragemnet" element={<Fragemnet />}/>
+//        <Route path="Without_Fragment" element={<Without_Fragment/>}/>
+//        <Route path="Manage" element={<Manage/>}/>
+//        <Route path="Custom_Hook" element={<Custom_Hook/>}/>
+//        <Route path="/Manages" element={<Manages/>}/>
+//        <Route path="MaintainData" element={<MaintainData/>}/>
+//        <Route path="/Enhancedata" element={<Enhancedata name="Ramesh kumar "/>}/>
+//        <Route path="/DashBoardinformation" element={<DashBoardinformation  name="sanjai kumar"/>}/>
+//       <Route path="/UserDetails" element={<UserDetails />} />
+//       <Route path="ParentComponents" element={<ParentComponents/>}/>
+//       <Route path="Child_Components" element={<Child_Components name="ramesh kumar"/>}/>
+//       <Route path="Child_Component" element={<Child_Component/>}/>
+//       <Route path="UserProfile" element={<UserProfile/>}/>
+//       <Route path="Calculating_Number" element={<Calculating_Number/>}/>
+//       <Route path="Product_Flitering" element={<Product_Flitering/>}/>
+//       <Route path="React_Callback" element={<React_Callback/>}/>
+//       <Route path="Child" element={<Child/>}/>
+//       <Route path="Usememo_Without" element={<Usememo_Without/>}/> */}
+       
+//        {/* 30-11-2026 */}
+//        {/* <Route path="Functional_Components" element={<Functional_Components/>}/>
+//       <Route path="/Welcome" element={<Welcome/>}/>
+//       <Route path="/Jsx_Button" element={<Jsx_Button/>}/>
+//        <Route path="/Props" element={<Props  name="Ramesh" age="25" Email="rameshcs123@gmail.com" Course="React" />}/> */}
+//       {/* <Route path="/Props" element={<Props name="Kumar" age="26" Email="kumarcs123@gmail.com" Course="Java" />}/>
+//       <Route path="/Destructuring_Props" element={<Destructuring_Props name="Ramesh" age={26} email="ramesh@123gmail.com" Department="BE(CSE)" contact="123467890" passedout={2026}/>}/>
+//       <Route path="Adding_Count" element={<Adding_Count/>}/>
+
+//       <Route path="Student_1" element={<Student_1 name="Ramesh" Age={26} Company="NYB-infotech Pvt"/>}/>
+//       <Route path="/Staff" element={<Staff/>}/>
+//       <Route path="/Principal" element={<Principal/>}/> */}
+
+//       {/* 01-12-2026 */}
+//         {/* <Route path="/IF_else_Statement" element={<IF_else_Statement/>}/>
+//         <Route path="/Login_Condition" element={<Login_Condition/>}/>
+//         <Route path="/Checkin" element={<Checkin/>}/>
+//         <Route path="/Logical_And" element={<Logical_And/>}/>
+//         <Route path="Student_Grade" element={<Student_Grade/>}/>
+//         <Route path="/List_Product" element={<List_Product/>}/>
+//         <Route path="/DataManaged" element={<DataManaged />}/>
+//         <Route path="/UseEffect" element={<UseEffect/>}/>
+//         <Route path="/With_dependency" element={<With_dependency/>}/>
+//         <Route path="/Without_Dependency" element={<Without_Dependency/>}/>
+//         <Route path="Empty_Depden" element={<Empty_Depden/>}/>
+//         <Route path="/GetData" element={<GetData />}/>
+//         <Route path="/Post" element={<Post/>}/>
+//         <Route path="/PUT_Data" element={<PUT_Data/>}/> */}
+
+//         {/* 03-12-2026 */}
+
+//         {/* <Route path="/Patch" element={<Patch/>}/>
+//         <Route path="/Delete" element={<Delete/>}/>
+//         <Route path="/Useref_Focus" element={<Useref_Focus/>}/>
+//         <Route path="/ManageInformation" element={<ManageInformation/>}/>
+//         <Route path="/Managed_Datas" element={<Managed_Datas/>}/>
+//         <Route path="/UseReducer" element={<UseReducer/>}/>
+//         <Route path="/ShareData" element={<ShareData/>}/>
+//          */}
+
+
+//          {/* 04-12-2026 */}
+
+//          <Route path="/Parent_without_reactmemo" element={<Parent_without_reactmemo/>}/>
+//          <Route path="/Parent_with_Reactmemo" element={<Parent_with_Reactmemo/>}/>
+//          <Route path="/Product_Data" element={<Product_Data/>}/>
+//          <Route path="/UseCallback_Method" element={<UseCallback_Method/>}/>
+//          <Route path="/Parent_method" element={<Parent_method/>}/>
+//          <Route path="/User_Custom_Hooks" element={<User_Custom_Hooks/>}/>
+//          <Route path="/UserForm_Hooks" element={<UserForm_Hooks/>}/>
+
+//          <Route path="Lazy_Loading" element={<Lazy_Loading/>}/>
+         
 //       </Routes>
 //       </BrowserRouter>
 //   )
 // }
 
-// export default App
-
-
-
-
-// import React from 'react'
-
-
-
-// // function App() {
-// //   const name ={ name: "Kumar" }
-
-// // function Child({username}) {
-// //   return (
-// //     <div>
-// //         <h2>Child components</h2>
-// //         <GrandChild username={username}/>
-        
-// //     </div>
-// //   )
-// //     }
-
-// //   function GrandChild({username}) {
-// //   return (
-// //     <div>
-// //         <h2>GrandChild components</h2>
-// //         <h2>hi hello my name is: {username.name}</h2>
-// //     </div>
-// //   )
-// //     }
-
-// //   return (
-// //     <>
-// //     <Child username={name}/>
-// //     </>
-// //   )
-// // }
-
-// // export default App
-
-// // import User from "./assets/05-11-2026/Context API/Propsdrilling/User"
-// // import Profile from "./assets/05-11-2026/Context API/Propsdrilling/Profile"
-
-// // function App() {
-// //    const  username = "ramesh";
-// //   return (
-    
-// //     <div>
-// //       <User.Provider value={username}>
-// //         <h1>My application</h1>
-// //         <Profile/>
-// //       </User.Provider>
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-// //  provider
-
-// // import User from "./assets/05-11-2026/Context API/Propsdrilling/User"
-// // import Profile from "./assets/05-11-2026/Context API/Propsdrilling/Profile"
-
-// // function App() {
-// //    const  username = "ramesh";
-// //   return (
-    
-// //     <div>
-// //       <User.Provider value={username}>
-// //         <h1>My application</h1>
-// //         <Profile/>
-// //       </User.Provider>
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-// // consumer
-
-// // import User from "./assets/05-11-2026/Context API/Propsdrilling/User"
-// // import Profile from "./assets/05-11-2026/Context API/Propsdrilling/Profile"
-// // function App() {
-// //   return (
-    
-// //     <div>
-// //       <User.Provider value="ramesh">
-// //         <Profile/>
-// //       </User.Provider>
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-
-
-// // import User from "./assets/05-11-2026/Context API/Propsdrilling/User"
-// // import Profile from "./assets/05-11-2026/Context API/Propsdrilling/Profile"
-// // function App() {
-// //   return (
-    
-// //     <div>
-// //       <User.Provider value="ramesh">
-// //         <Profile/>
-// //       </User.Provider>
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-// // import {useReducer} from "react"
-
-// // function ReducerFunction(state, action) {
-// //   switch (action.type) {
-// //     case "Increment":
-// //       return state + 1
-// //     case "Decrement":
-// //       return state - 1
-// //     case "Reset":
-// //       return 0
-// //     default:
-// //       return state
-// //   }
-// // }
-
-// // function App() {
-
-// //   const [count ,dispatch]=useReducer(ReducerFunction,0);
-
-// //   return (
-// //     <div>
-// //       <h2>count:{count}</h2>
-     
-// //      <button onClick={()=>{dispatch({type:"Increment"})}}>Increment</button>
-
-// //      <br />
-// //      <br />
-// //      <button onClick={()=>{dispatch({type:"Decrement"})}}>Decrement</button>
-
-// //      <br />
-// //      <br />
-// //      <button onClick={()=>{dispatch({type:"Reset"})}}>Reset</button>
-
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// // import {useReducer} from "react"
-// // const initialState={
-// //     name:"",
-// //     email:"",
-// //     age:0
-// //   }
-// // function ReducerFunction(state, action) {
-// //   switch (action.type) {
-// //     case "Update_name":
-// //       return {
-// //         ...state, name: action.payload
-// //       };
-// //     case "Update_email":
-// //       return {
-// //         ...state, email: action.payload
-// //       };
-// //     case "Update_age":
-// //       return {
-// //         ...state,age:action.payload
-// //       };
-
-// //     case "Reset":
-// //       return initialState;
-
-// //     default:
-// //       return state
-// //   }
-// // }
-
-// // function App() {
-
-// //   const [state ,dispatch]=useReducer(ReducerFunction,initialState);
-
-// //   return (
-// //     <div>
-// //       <h2>Student Details</h2>
-
-// //       <input
-// //           placeholder="Enter your name"
-// //           value={state.name}
-// //           onChange={(e)=>{
-// //             dispatch({
-// //               type:"Update_name",
-// //               payload: e.target.value
-// //             })
-// //           }}
-// //       />
-
-// //       <br /><br />
-
-// //       <input
-// //           placeholder="Enter your Email"
-// //           value={state.email}
-// //           onChange={(e)=>{
-// //             dispatch({
-// //               type:"Update_email",
-// //               payload: e.target.value
-// //             })
-// //           }}
-// //       />
-
-// //       <br />
-// //       <br />
-
-// //       <input
-// //           placeholder="Enter your age"
-// //           value={state.age}
-// //           onChange={(e)=>{
-// //             dispatch({
-// //               type:"Update_age",
-// //               payload: e.target.value
-// //             })
-// //           }}
-// //       />
-
-
-// //          <h3> Student Information</h3>
-
-// //          <p>Name:{state.name}</p>
-// //          <p>Email:{state.email}</p>
-// //          <p>age:{state.age}</p>
-
-// //          <button onClick={()=>dispatch({type:"Reset"})}>Reset</button>
-
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-
-
-// // import useComponents from './assets/05-11-2026/Custom_Hook/useComponents'
-
-// // function App() {
-
-// //   const {count,increment,decrement}=useComponents();
-// //   return (
-// //     <div>
-// //       <h2>count:{count}</h2>
-// //       <button onClick={increment}>increment</button>
-// //       <br />
-// //       <br />
-// //       <button onClick={decrement}>increment</button>
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-
-// //  import UseCountertwo from "./assets/05-11-2026/Custom_Hook/useCountertwo";
-// // function App() {
-// //   return (
-// //     <div>
-// //       <UseCountertwo/>
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-// // import Form_Handling from './assets/06-11-2026/Custom_Hook/Form_Handling'
-
-// // function App() {
-
-// //   return (
-// //     <div>
-// //        < Form_Handling/>
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-// // import UseRef from "./assets/06-11-2026/Advance_React/UseRef";
-
-// // function App() {
-// //   return (
-// //     <div>
-// //       <UseRef/>
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-
-// // import Dom_Reference from "./assets/06-11-2026/Advance_React/Dom_Reference";
-
-// // function App() {
-// //   return (
-// //     <div>
-// //       < Dom_Reference/>
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-
-// // import Uncontrolled from "./assets/06-11-2026/Advance_React/Uncontrolled";
-// // import Resuable from "./assets/06-11-2026/Advance_React/Resuable";
-// // 
-
-// // function App() {
-// //   return (
-// //     <div>
-// //       <Uncontrolled />
-// //       <Resuable name="Login"/>
-// //       <Resuable name="Register"/>
-// //       <Resuable name="submit"/>
-      
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-
-
-// // import ComponentCopostion from "./assets/06-11-2026/ComponentCopostion";
-
-// // function App() {
-// //   return (
-// //     <div>
-// //       < ComponentCopostion >
-// //       <h2>Student details</h2>
-// //       <h2>Student :Ramesh</h2>
-// //       <h2>Course: react</h2>
-// //       </ComponentCopostion>
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-// // import ErrorHandling from "./assets/06-11-2026/Advance_React/ErrorHandling";
-
-// // function App() {
-// //   return (
-// //     <ErrorHandling/>
-// //   )
-// // }
-
-// // export default App
-
-
-// // import UserContext from "./assets/06-11-2026/Context_Api/UserContext";
-// // import Profile from "./assets/06-11-2026/Context_Api/Profile";
-// // import Home from "./assets/06-11-2026/Context_Api/Home";
-
-// // function App() {
-// //   const username="ramesh";
-// //   return (
-// //     <div>
-// //        <UserContext.Provider value={username}>
-// //         <Profile/>
-// //         <Home/>
-// //        </UserContext.Provider>
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-
-// // // using props drilling methods
-// // import Child from './assets/06-11-2026/Context_Api/Child'
-
-// // function App() {
-// //   const name ="kumar",email="ramesh@123.com"
-
-// //   return (
-// //     <>
-// //      <Child name={name} email={email} />    
-// //     </>
-// //   )
-// // }
-
-// // export default App;
-
-
-// // consumer and provider
-
-
-// // import SchoolPrincipal from "./assets/06-11-2026/Context_Api/SchoolPrincipal"
-// // import Staff from "./assets/06-11-2026/Context_Api/Staff";
-
-// // function App() {
-
-// //   return (
-// //     <div>
-// //     <SchoolPrincipal.Provider value="ramesh">
-// //       < Staff/>
-
-// //     </SchoolPrincipal.Provider>
-  
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-
-// // redux
-
-// // import {useSelector,useDispatch} from "react-redux"
-
-// // import {increment,decrement} from"./assets/10-11-2026/Redux/CreateCounter"
-// // function App() {
-
-// //   const count =useSelector(
-// //     (state)=>state.count.count
-// //   );
-// //   const dispatch= useDispatch();
-// //   return (
-// //     <div>
-// //           <h1>count:{count}</h1>
-// //           <button onClick={()=>dispatch(increment())}>Increment</button>
-// //           <br />
-// //           <br />
-// //           <button onClick={()=>dispatch(decrement())}>Decrement</button>
-
-// //           <button onClick={()=>dispatch(reset())}>Reset</button>
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-
-
-// // import UserContext from "./assets/11-11-2026/ContextAPI/UserContext";
-// // import GlobalState from "./assets/11-11-2026/ContextAPI/GlobalState"
-
-// // function App() {
-// //   const name="Ramesh"
-// //   return (
-// //     <>
-// // <UserContext.Provider value={name}>
-// // < GlobalState/>
-// // </UserContext.Provider>
-// //     </>
-// //   )
-// // }
-
-// // export default App
-
-// // Global access te data using useState
-
-// // import UserContext from './assets/11-11-2026/Globalstate_with _Usestate/UserContext'
-// // import Home from "./assets/11-11-2026/Globalstate_with _Usestate/Home"
-// // import {useState} from "react"
-// // function App() {
-// //   const [name, setName]=useState("ramesh");
-// //   return (
-// //     <div>
-// //         <UserContext.Provider value={{name,setName}}>
-// //           <Home/>
-// //         </UserContext.Provider>
-// //     </div>
-// //   )
-// // }
-
-// // export default App
-
-
-// // using consumer
-
-// // import Principal from "./assets/11-11-2026/Consumer/Principal";
-// // import Staff from "./assets/11-11-2026/Consumer/Staff";
-// // function App() {
-
-// //   const name= "ramesh";
-// //   return (
-// //     <>
-// //        <Principal.Provider value={name}>
-// //         <Staff/>
-// //        </Principal.Provider>
-// //     </>
-// //   )
-// // }
-
-// // export default App
-
-
-
-
-
-// import { useSelector,useDispatch } from "react-redux";
-// import {increment,decrement,reset} from "./assets/11-11-2026/Redux and Redux Toolkit/CreateSlice"
-// function App() {
-
-//   const count= useSelector((state)=>state.Counter.value);
-
-//   const dispatch =useDispatch();
-//   return (
-//     <>
-//        <h2>count:{count}</h2>
-
-//       <button onClick={() => dispatch(increment())}>Increment</button>
-//        <br />
-//        <br />
-//       <button onClick={() => dispatch(decrement())}>Decrement</button>
-
-//       <br/>
-
-//       <button onclick={()=>dispatch(reset())}>Reset</button>
-//     </>
-//   )
-// }
-
-// export default App
-
-
-import { BrowserRouter, Routes, Route,Link, Router } from "react-router-dom";
-// import Dashboard from "./assets/05-11-2026/React_router/Dashboard";
-// import Home from "./assets/05-11-2026/React_router/Home";
-// import Profile from "./assets/05-11-2026/React_router/Profile";
-// import Setting from "./assets/05-11-2026/React_router/Setting";
-// import Page_404 from "./assets/05-11-2026/React_router/Page_404";
-//  import Student from "./assets/05-11-2026/React_router/Student";
-// import Home1 from "./assets/11-11-2026/Redux and Redux Toolkit/Home1";
-// import Profile1 from "./assets/11-11-2026/Redux and Redux Toolkit/Profile1";
-// import AccessHome from "./assets/11-11-2026/Redux/AccessHome"
-// import Accessprofile from "./assets/11-11-2026/Redux/Accessprofile"
-// import AccessPerson from "./12-11-2026/Redux/AccessPerson";
-// import Homepage from "./12-11-2026/Pages/Homepage";
-// import AboutPage from "./12-11-2026/Pages/AboutPage";
-// import CounterPage from "./12-11-2026/Pages/CounterPage";
-import GetMethod from "./assets/12-11-2026/API fundamentals/GetMethod"
-import PostMethod from "./assets/12-11-2026/API fundamentals/PostMethod";
-import Login from "./16-11-2026/Conditional_Rendering_React/Login";
-import DashBoard from "./16-11-2026/Conditional_Rendering_React/DashBoard";
-import Task from "./16-11-2026/Project/Task";
-import UseEffect_with_dependency from "./18-11-2026/UseEffect_Hooks/UseEffect_with_dependency";
-import UseEffect_without_dependency from "./18-11-2026/UseEffect_Hooks/UseEffect_without_dependency";
-import UseEffect_Empty_dependency from "./18-11-2026/UseEffect_Hooks/UseEffect_Empty_dependency";
-import CleanupInterval from "./18-11-2026/UseEffect_Hooks/CleanupInterval";
-import Api_Cancel_Request from "./18-11-2026/UseEffect_Hooks/Api_Cancel_Request";
-import GET_Method from "./18-11-2026/API/GET_Method";
-import POST_Method from "./18-11-2026/API/POST_Method";
-import PUT_Method from "./18-11-2026/API/PUT_Method";
-import DELETE_Method from "./18-11-2026/API/DELETE_Method";
-import PATCH_Method from "./18-11-2026/API/PATCH_Method";
-import PATCH_Axios_Method from "./18-11-2026/API/PATCH_Axios_Method";
-import Controlled_Component from "./19-11-2026/Controlled_compoenets/Controlled_Component";
-import Multiple_Controlled_Components from "./19-11-2026/Controlled_compoenets/Multiple_Controlled_Components";
-import Uncontrolled_Components from "./19-11-2026/Uncontrolled_Components/Uncontrolled_Components";
-import Multiple_Uncontrolled_Components from "./19-11-2026/Uncontrolled_Components/Multiple_Uncontrolled_Components";
-import Text_Field from "./23-11-2026/Dynamic_Form_Handling/Text_Field";
-import Task1 from "./23-11-2026_Task/Task1";
-import Task2 from "./23-11-2026_Task/Task2";
-import Dynamic_Text_field from "./23-11-2026/Dynamic_Form_Handling/Dynamic_Text_field";
-import Text_Area from "./23-11-2026/Dynamic_Form_Handling/Text_Area";
-import DroupDown from "./23-11-2026/Dynamic_Form_Handling/DroupDown";
-import RadioButton from "./23-11-2026/Dynamic_Form_Handling/RadioButton";
-import CheckBox from "./23-11-2026/Dynamic_Form_Handling/CheckBox";
-import FileInput from "./23-11-2026/Dynamic_Form_Handling/FileInput";
-import Student_Form from "./23-11-2026/Dynamic_Form_Handling/Assessment/Student_Form";
-import HOC from "./24-11-2026/Highter_order_components/HOC";
-import EnhancedDetail from "./24-11-2026/Highter_order_components/HOC_Pops";
-import ManagedData from "./24-11-2026/Creating_ HOC/ManagedData";
-import StoreData_HOC from "./24-11-2026/Authentication_HOC/StoreData_HOC";
-import Fragemnet from "./26-11-2026/Fragment/Fragemnet";
-import Without_Fragment from "./26-11-2026/Fragment/Without_Fragment";
-import Manage from "./26-11-2026/Fragment/Manage";
-import Custom_Hook from "./26-11-2026/Custom_Hooks/Custom_Hook";
-import Manages from "./26-11-2026/Custom_Hooks/useFetch/Manages";
-import MaintainData from "./26-11-2026/HOC_components/HOC/MaintainData";
-import Enhancedata from "./26-11-2026/HOC_components/HOC_Props/UserData";
-import DashBoardinformation from "./26-11-2026/HOC_components/Authentication/DashBoardinformation";
-import UserDetails from "./26-11-2026/HOC_components/Loading_HOC/UserDetails";
-import ParentComponents from "./27-11-2026/PureComponents/ParentComponents";
-import Child_Components from "./27-11-2026/React_Memo()/Without_Uisng_React_Memo/Child_Components";
-import Child_Component from "./27-11-2026/React_Memo()/With_using_ReactMemo/Child_componnet";
-import UserProfile from "./27-11-2026/React_Memo()/Real_Time_Profie/UserProfile";
-import Calculating_Number from "./27-11-2026/UseMemo()/Calculating_Number";
-import Product_Flitering from "./27-11-2026/UseMemo()/Product_Flitering";
-import React_Callback from "./27-11-2026/React_Callback()/React_Callback";
-import Child from "./27-11-2026/React_Callback()/Child";
-import Usememo_Without from "./27-11-2026/UseMemo()/useMemo_without";
-import Functional_Components from "./30-11-2026/React_Fundamentals/Components/Functional_Components/Functional_Components";
-import Welcome from "./30-11-2026/React_Fundamentals/Components/Class_Components/Class_Components";
-import Jsx_Button from "./30-11-2026/React_Fundamentals/JSX/Jsx_Button";
-import Props from "./30-11-2026/React_Fundamentals/Props/Props";
-import Destructuring_Props from "./30-11-2026/React_Fundamentals/Props/Destructuring_Props";
-import Adding_Count from "./30-11-2026/React_Fundamentals/State/Adding_Count";
-import Student_1 from "./30-11-2026/React_Fundamentals/Parent_and_Child_communication/Parent_to_Child_Communication/Student_1";
-import Staff from "./30-11-2026/React_Fundamentals/Parent_and_Child_communication/Child_to_Parent_Communication/Staff";
-import Principal from "./30-11-2026/React_Fundamentals/Parent_and_Child_communication/Child_to_Child_communication/Principal";
-import IF_else_Statement from "./01-12-2026/Conditional_Rendering/IF_else_Statement/IF_else_Statement";
-import Login_Condition from "./01-12-2026/Conditional_Rendering/IF_else_Statement/Login_Condition";
-import Checkin from "./01-12-2026/Conditional_Rendering/Ternary_Operator_conditional/Checkin";
-import Logical_And from "./01-12-2026/Conditional_Rendering/Logical_AND/Logical_And";
-import Student_Grade from "./01-12-2026/Conditional_Rendering/Switch_Statement/Student_Grade";
-import List_Product from "./01-12-2026/List_Rendering/List_Product";
-import DataManaged from "./01-12-2026/UseState/DataManaged";
-import UseEffect from "./01-12-2026/UseEffect/UseEffect";
-import With_dependency from "./01-12-2026/UseEffect/With_dependency_UseEffect/With_dependency";
-import Without_Dependency from "./01-12-2026/UseEffect/Without_depedency_useEffect/Without_Dependency";
-import Empty_Depden from "./01-12-2026/UseEffect/Empty_Dependency/Empty_Depden";
-import GetData from "./01-12-2026/API_Calls/API_Handling/GetData";
-import Post from "./01-12-2026/API_Calls/API_Handling/Post";
-import PUT_Data from "./01-12-2026/API_Calls/API_Handling/PUT_Data";
-import Patch from "./03-12-2026/API_Calls/Patch";
-import Delete from "./03-12-2026/API_Calls/Delete";
-import Useref_Focus from "./03-12-2026/UseRef/Useref_Focus";
-import ManageInformation from "./03-12-2026/Context_API/ContextAPI_method/ManageInformation";
-import Managed_Datas from "./03-12-2026/Context_API/Cart_Product/Managed_Datas"
-import UseReducer from "./03-12-2026/UseReducer/UseReducer";
-import ShareData from "./03-12-2026/Redux_Topics/Redux/ShareData";
-import Parent_without_reactmemo from "./04-12-2026/Perform_Optimization/React.memo() method/Without_React.memo()/Parent_without_reactmemo";
-import Parent_with_Reactmemo from "./04-12-2026/Perform_Optimization/React.memo() method/With_React.memo() method/Parent_with_Reactmemo";
-import Product_Data from "./04-12-2026/Perform_Optimization/usememo() method/Product_Data";
-import UseCallback_Method from "./04-12-2026/Perform_Optimization/useCallBack()method/UseCallback_Method";
-import Parent_method from "./04-12-2026/Perform_Optimization/useCallBack()method/React_memo_&_use_callback/Parent_method";
-import User_Custom_Hooks from "./04-12-2026/Perform_Optimization/Custom_Hooks/UseFetch_API/User_Custom_Hooks";
-import UserForm_Hooks from "./04-12-2026/Perform_Optimization/Custom_Hooks/UseForm_method/UserForm_Hooks";
-
-
-
-
-
-
-
+// export default App;
+
+
+import {BrowserRouter,Routes,Route,Link} from 'react-router-dom'
+import Manga_Data from './07-12-2026/React_Router/React_navigation/Manga_Data'
+import Lazy_Loading from './07-12-2026/Lazy_Loading/Lazy_Loading';
+import Link_Paegs from './07-12-2026/React_Router/React_navigation/Link_Paegs';
+import Product from './07-12-2026/React_Router/Dynamic_Routes/using_ID/Product';
+import Employees from './07-12-2026/React_Router/Dynamic_Routes/Dynamic_Using_ID/Employees';
+import Home from './07-12-2026/React_Router/Dynamic_Routes/UseNavigation/Home';
+import About from './07-12-2026/React_Router/Dynamic_Routes/UseNavigation/About';
+import Contact from './07-12-2026/React_Router/Dynamic_Routes/UseNavigation/Contact';
+import Profile from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Profile';
+import Setting from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Setting';
+import Report from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Report';
+import Dashboard from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Dashboard';
 
 function App() {
   return (
-      <BrowserRouter>
-      {/* <Link to="/">Go to home page</Link>
-      <Link to="/Home">HomePage </Link>{"|"} 
-      <Link to="/AboutPage">AboutPage </Link>{"|"}
-      <Link to="/CounterPage">CounterPage </Link>{"|"} */}
+    <>
+    <BrowserRouter>
       
-      <Routes>
-        {/* <Route path="/Dashboard" element={<Dashboard/>}/>
-        <Route path="/Home" element={<Home/>}/>
-        <Route path="/Profile" element={<Profile/>}/>
-        <Route path="/Setting" element={<Setting/>}/>
-        <Route path ="*" element={<Page_404/>}/>
-        <Route path='/Home1' element ={<Home1/>}/>
-        <Route path="/Profile" element ={< Profile1/>}/>
-        <Route path="/Student/:id/:name" element={<Student />}/>
-        <Route path="/AccessHome" element ={<AccessHome/>}/>
-        <Route path="/Accessprofile" element ={<Accessprofile/>}/>
-        <Route path="./" element={< AccessPerson/>}/>
+      <Link to="/Lazy_Loading">Lazy_Loading</Link>{"||"}
+      <Link to="/Manga_Data">Manga_Data</Link>{"||"}
+      <Link to="/Link_paegs">Link_paegs</Link>  {"||"}
+      <Link to="/Employees">Employees</Link>{"||"}
+      <Link to="/Dashboard">DashBoard</Link>
+      
 
-        <Route path="/HomePage" element={<Homepage />} />
-        <Route path="/AboutPage" element={<AboutPage />} />
-        <Route path="/CounterPage" element={<CounterPage />}/> */}
-        {/* <Route path="/GetMethod"element={<GetMethod />} />
-        <Route path="/PostMethod"element={<PostMethod />} /> */}
-        {/* <Route path="/Login" element={<Login />}/> */}
-        {/* <Route path="/DashBoard" element ={<DashBoard/>}/>
-        <Route path="/Task" element={< Task/>}/>
-        <Route path="/UseEffect_with_dependency" element ={<UseEffect_with_dependency />} />
-        <Route path="/UseEffect_without_dependency" element={<UseEffect_without_dependency/>}/>
-        <Route path="UseEffect_Empty_dependency" element={<UseEffect_Empty_dependency/>}/>
-        <Route path="/CleanupInterval" element={<CleanupInterval />}/>
-        <Route path="Api_Cancel_Request" element={<Api_Cancel_Request/>}/>
-        <Route path="/GET_Method" element={<GET_Method/>} />
-        <Route  path="/POST_Method" element ={<POST_Method/>}/>
-        <Route path="/PUT_Method" element={<PUT_Method/>}/>
-        <Route path="/DELETE_Method" element={<DELETE_Method/>}/>
-        <Route path="/PATCH_Method" element={<PATCH_Method/>}/>
-        <Route path="/PATCH_Axios_Method" element={<PATCH_Axios_Method/>}/>
-        <Route path="/Controlled_Component" element={<Controlled_Component/>}/>
-        <Route path="/Multiple_Controlled_Components" element={<Multiple_Controlled_Components/>} />
-        <Route path="/Uncontrolled_Components" element={<Uncontrolled_Components/>}/>
-        <Route path="/Multiple_Uncontrolled_Components" element={<Multiple_Uncontrolled_Components/>}/>
-        <Route path="/Text_Field" element={<Text_Field/>}/>
-        <Route path="/Task1" element={<Task1/>}/>
-        <Route path="/Task2" element ={<Task2/>}/>
-        <Route path="/Dynamic_Text_field" element={<Dynamic_Text_field/>}/>
-        <Route path="/Text_Area" element={<Text_Area/>}/>
-        <Route path="/Droupdown" element={<DroupDown/>}/>
-        <Route path="/RadioButton" element={<RadioButton/>}/>
-        <Route path="/CheckBox" element ={<CheckBox/>}/>
-        <Route path="/FileInput" element ={<FileInput/>}/>
-        <Route path="/Student_Form" element={<Student_Form/>}/>
-        <Route path="/HOC" element={<HOC />} />
-       <Route path="/EnhancedDetail" element={< EnhancedDetail name="Ramesh"/>}/>
-       <Route path="/ManagedData" element={<ManagedData/>}/>
-       <Route path="/StoreData_HOC" element={<StoreData_HOC/>}/> */}
-       {/* <Route path="/Fragemnet" element={<Fragemnet />}/>
-       <Route path="Without_Fragment" element={<Without_Fragment/>}/>
-       <Route path="Manage" element={<Manage/>}/>
-       <Route path="Custom_Hook" element={<Custom_Hook/>}/>
-       <Route path="/Manages" element={<Manages/>}/>
-       <Route path="MaintainData" element={<MaintainData/>}/>
-       <Route path="/Enhancedata" element={<Enhancedata name="Ramesh kumar "/>}/>
-       <Route path="/DashBoardinformation" element={<DashBoardinformation  name="sanjai kumar"/>}/>
-      <Route path="/UserDetails" element={<UserDetails />} />
-      <Route path="ParentComponents" element={<ParentComponents/>}/>
-      <Route path="Child_Components" element={<Child_Components name="ramesh kumar"/>}/>
-      <Route path="Child_Component" element={<Child_Component/>}/>
-      <Route path="UserProfile" element={<UserProfile/>}/>
-      <Route path="Calculating_Number" element={<Calculating_Number/>}/>
-      <Route path="Product_Flitering" element={<Product_Flitering/>}/>
-      <Route path="React_Callback" element={<React_Callback/>}/>
-      <Route path="Child" element={<Child/>}/>
-      <Route path="Usememo_Without" element={<Usememo_Without/>}/> */}
-       
-       {/* 30-11-2026 */}
-       {/* <Route path="Functional_Components" element={<Functional_Components/>}/>
-      <Route path="/Welcome" element={<Welcome/>}/>
-      <Route path="/Jsx_Button" element={<Jsx_Button/>}/>
-       <Route path="/Props" element={<Props  name="Ramesh" age="25" Email="rameshcs123@gmail.com" Course="React" />}/> */}
-      {/* <Route path="/Props" element={<Props name="Kumar" age="26" Email="kumarcs123@gmail.com" Course="Java" />}/>
-      <Route path="/Destructuring_Props" element={<Destructuring_Props name="Ramesh" age={26} email="ramesh@123gmail.com" Department="BE(CSE)" contact="123467890" passedout={2026}/>}/>
-      <Route path="Adding_Count" element={<Adding_Count/>}/>
-
-      <Route path="Student_1" element={<Student_1 name="Ramesh" Age={26} Company="NYB-infotech Pvt"/>}/>
-      <Route path="/Staff" element={<Staff/>}/>
-      <Route path="/Principal" element={<Principal/>}/> */}
-
-      {/* 01-12-2026 */}
-        {/* <Route path="/IF_else_Statement" element={<IF_else_Statement/>}/>
-        <Route path="/Login_Condition" element={<Login_Condition/>}/>
-        <Route path="/Checkin" element={<Checkin/>}/>
-        <Route path="/Logical_And" element={<Logical_And/>}/>
-        <Route path="Student_Grade" element={<Student_Grade/>}/>
-        <Route path="/List_Product" element={<List_Product/>}/>
-        <Route path="/DataManaged" element={<DataManaged />}/>
-        <Route path="/UseEffect" element={<UseEffect/>}/>
-        <Route path="/With_dependency" element={<With_dependency/>}/>
-        <Route path="/Without_Dependency" element={<Without_Dependency/>}/>
-        <Route path="Empty_Depden" element={<Empty_Depden/>}/>
-        <Route path="/GetData" element={<GetData />}/>
-        <Route path="/Post" element={<Post/>}/>
-        <Route path="/PUT_Data" element={<PUT_Data/>}/> */}
-
-        {/* 03-12-2026 */}
-
-        {/* <Route path="/Patch" element={<Patch/>}/>
-        <Route path="/Delete" element={<Delete/>}/>
-        <Route path="/Useref_Focus" element={<Useref_Focus/>}/>
-        <Route path="/ManageInformation" element={<ManageInformation/>}/>
-        <Route path="/Managed_Datas" element={<Managed_Datas/>}/>
-        <Route path="/UseReducer" element={<UseReducer/>}/>
-        <Route path="/ShareData" element={<ShareData/>}/>
-         */}
-
-
-         {/* 04-12-2026 */}
-
-         <Route path="/Parent_without_reactmemo" element={<Parent_without_reactmemo/>}/>
-         <Route path="/Parent_with_Reactmemo" element={<Parent_with_Reactmemo/>}/>
-         <Route path="/Product_Data" element={<Product_Data/>}/>
-         <Route path="/UseCallback_Method" element={<UseCallback_Method/>}/>
-         <Route path="/Parent_method" element={<Parent_method/>}/>
-         <Route path="/User_Custom_Hooks" element={<User_Custom_Hooks/>}/>
-         <Route path="/UserForm_Hooks" element={<UserForm_Hooks/>}/>
+     
+     
+    <Routes>
+          <Route path="/Lazy_Loading" element={<Lazy_Loading/>}/>
+         <Route path="/Manga_Data" element={<Manga_Data/>}/>
+         <Route path="/Link_Paegs/*" element={<Link_Paegs/>}/>
         
-      </Routes>
-      </BrowserRouter>
+         <Route path="/Product/:id" element={<Product/>}/>
+         <Route path="/Employees/:id" element={<Employees/>}/>
+         <Route path="/" element={<Home/>}/>
+         <Route path="/About" element={<About/>}/>
+         <Route path="/Contact" element={<Contact/>}/>
+         <Route path="/Profile" element={<Profile/>}/>
+         <Route path="/Setting" element={<Setting/>}/>
+         <Route path="/Report" element={<Report/>}/>
+         <Route path="/Dashboard" element={<Dashboard/>}/>
+         
+    </Routes>
+    </BrowserRouter>
+    </>
   )
 }
 
