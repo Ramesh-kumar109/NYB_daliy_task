@@ -953,17 +953,30 @@ import Profile from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Prof
 import Setting from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Setting';
 import Report from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Report';
 import Dashboard from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Dashboard';
+import Controlled_Components from './08-12-2026/Components/Controlled_Components/Controlled_Components';
+import Uncontrolled_Components from './08-12-2026/Components/UnControlled_Components/uncontrolled_Components';
+import Registration_Form from './08-12-2026/Form_Handling/Registration_Form';
+import Form_Register from './08-12-2026/Form_Validation/Form_Register';
+import Student_Register_form from './08-12-2026/Form_Validation/Student_Register_form';
+import Dynamic_Field from './08-12-2026/Dynamic_Form_Field/Dynamic_Field';
 
 function App() {
   return (
     <>
     <BrowserRouter>
       
-      <Link to="/Lazy_Loading">Lazy_Loading</Link>{"||"}
-      <Link to="/Manga_Data">Manga_Data</Link>{"||"}
-      <Link to="/Link_paegs">Link_paegs</Link>  {"||"}
-      <Link to="/Employees">Employees</Link>{"||"}
-      <Link to="/Dashboard">DashBoard</Link>
+      <Link to="/Lazy_Loading">Lazy_Loading</Link>{" || "}
+      <Link to="/Manga_Data">Manga_Data</Link>{" || "}
+      <Link to="/Link_paegs">Link_paegs</Link>  {" || "}
+      <Link to="/Employees">Employees</Link>{" || "}
+      <Link to="/Dashboard">DashBoard</Link>{" || "}
+      <Link to="/Controlled_Components">Controlled_Components</Link>{" || "}
+      <Link to="/UnControlled_Components">UnControlled_Components</Link>{" || "}
+      <Link to="/Registration_Form">Registration_Form</Link>{" || "}
+      <Link to="/Form_Register" >Form_Register</Link>{" || "}
+      <Link to="/Student_Register_form">Student_Register_form</Link>{" || "}
+      <Link to="/Dynamic_Field">Dynamic_Field</Link>
+      
       
 
      
@@ -982,6 +995,13 @@ function App() {
          <Route path="/Setting" element={<Setting/>}/>
          <Route path="/Report" element={<Report/>}/>
          <Route path="/Dashboard" element={<Dashboard/>}/>
+         <Route path="/Controlled_Components" element={<Controlled_Components/>}/>
+         <Route path="/Uncontrolled_Components" element={<Uncontrolled_Components/>}/>
+         <Route path="/Registration_Form" element={<Registration_Form/>}/>
+         <Route path="/Form_Register" element={<Form_Register/>}/>
+         <Route path="/Student_Register_form" element={<Student_Register_form/>}/>
+         <Route path="/Dynamic_Field" element={<Dynamic_Field/>}/>
+        
          
     </Routes>
     </BrowserRouter>
