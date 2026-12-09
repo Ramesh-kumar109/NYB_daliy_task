@@ -959,6 +959,15 @@ import Registration_Form from './08-12-2026/Form_Handling/Registration_Form';
 import Form_Register from './08-12-2026/Form_Validation/Form_Register';
 import Student_Register_form from './08-12-2026/Form_Validation/Student_Register_form';
 import Dynamic_Field from './08-12-2026/Dynamic_Form_Field/Dynamic_Field';
+import Get_Method from './09-12-2026/API_Calls/Get_Method';
+import Post_method from './09-12-2026/API_Calls/Post_method';
+import Patch_Method from './09-12-2026/API_Calls/Patch_Method';
+import Put_Method from './09-12-2026/API_Calls/Put_Method';
+import Delete_Method from './09-12-2026/API_Calls/Delete_Method';
+import Delete_Method_axios from './09-12-2026/API_Calls/Delete_Method_axios';
+import Query_Parameter from './09-12-2026/Query_Parameters/Query_Parameter';
+import Get_Error_Handling from './09-12-2026/Error_Handling/Get_Error_Handling';
+import Post_Error_Handling from './09-12-2026/Error_Handling/Post_Error_Handling';
 
 function App() {
   return (
@@ -975,7 +984,16 @@ function App() {
       <Link to="/Registration_Form">Registration_Form</Link>{" || "}
       <Link to="/Form_Register" >Form_Register</Link>{" || "}
       <Link to="/Student_Register_form">Student_Register_form</Link>{" || "}
-      <Link to="/Dynamic_Field">Dynamic_Field</Link>
+      <Link to="/Dynamic_Field">Dynamic_Field</Link>{" || "}
+      <Link to="/Get_Method">Get_Method</Link>{" || "}
+      <Link to="Post_method">Post_method</Link>{" || "}
+      <Link to="/Patch_Method">Patch_Method</Link>{" || "}
+      <Link to="/Put_Method">Put_Method</Link>{" || "}
+      <Link to="/Delete_Method">Delete_Method</Link>{" || "}
+      <Link to="/Delete_Method_axios">Delete_Method_axios</Link>{" || "}
+      <Link to="/Query_Parameter">Query_Parameter</Link>{" || "}
+      <Link to="/Get_Error_Handling">Get_Error_Handling</Link>{" || "}
+      <Link to="/Post_Error_Handling">Post_Error_Handling</Link>
       
       
 
@@ -1001,6 +1019,15 @@ function App() {
          <Route path="/Form_Register" element={<Form_Register/>}/>
          <Route path="/Student_Register_form" element={<Student_Register_form/>}/>
          <Route path="/Dynamic_Field" element={<Dynamic_Field/>}/>
+         <Route path="/Get_Method" element={<Get_Method/>}/>
+         <Route path="Post_method" element={<Post_method/>}/>
+         <Route path="/Patch_Method" element={<Patch_Method/>}/>
+         <Route path="/Put_Method" element={<Put_Method/>}/>
+         <Route path="/Delete_Method" element={<Delete_Method/>}/>
+         <Route path="/Delete_Method_axios" element={<Delete_Method_axios/>}/>
+         <Route path="/Query_Parameter" element={<Query_Parameter/>}/>
+         <Route path="/Get_Error_Handling" element={<Get_Error_Handling/>}/>
+         <Route path="/Post_Error_Handling" element={<Post_Error_Handling/>}/>
         
          
     </Routes>
