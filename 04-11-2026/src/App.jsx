@@ -968,6 +968,15 @@ import Delete_Method_axios from './09-12-2026/API_Calls/Delete_Method_axios';
 import Query_Parameter from './09-12-2026/Query_Parameters/Query_Parameter';
 import Get_Error_Handling from './09-12-2026/Error_Handling/Get_Error_Handling';
 import Post_Error_Handling from './09-12-2026/Error_Handling/Post_Error_Handling';
+import Manage_Theme_Data from './10-12-2026/Context_API/Manage_Data';
+import Manage_Data from './10-12-2026/Context_API/Manage_Data';
+import Reducer from './10-12-2026/UseReducer/Reducer';
+import UseReducer from './10-12-2026/UseReducer/UseReducer_method/UseReducer';
+import Data_Store from './10-12-2026/Global_State/Data_Store';
+import Maintain_Data_Redux from './10-12-2026/Redux/Redux_ToolKit_Method/Maintain_Data_Redux';
+import Access_Data from './10-12-2026/Redux/Redux_Toolkit_practice/Access_Data';
+
+
 
 function App() {
   return (
@@ -993,8 +1002,14 @@ function App() {
       <Link to="/Delete_Method_axios">Delete_Method_axios</Link>{" || "}
       <Link to="/Query_Parameter">Query_Parameter</Link>{" || "}
       <Link to="/Get_Error_Handling">Get_Error_Handling</Link>{" || "}
-      <Link to="/Post_Error_Handling">Post_Error_Handling</Link>
-      
+      <Link to="/Post_Error_Handling">Post_Error_Handling</Link>{" || "}
+      <Link to="/Manage_Data">Manage_Data</Link> {" || "}
+      <Link to="/Reducer">Reducer</Link>{" || "}
+      <Link to="/UseReducer">UseReducer</Link>{" || "}
+      <Link to="/Data_Store">Data_Store</Link> {" || "}
+      <Link to="/Maintain_Data_Redux">Maintain_Data_Redux</Link> {" || "}
+      <Link to="/Access_Data">Access_Data</Link>
+        
       
 
      
@@ -1028,6 +1043,13 @@ function App() {
          <Route path="/Query_Parameter" element={<Query_Parameter/>}/>
          <Route path="/Get_Error_Handling" element={<Get_Error_Handling/>}/>
          <Route path="/Post_Error_Handling" element={<Post_Error_Handling/>}/>
+         <Route path="/Manage_Data" element={<Manage_Data/>}/>
+         <Route path="/Reducer" element={<Reducer/>}/>
+         <Route path="UseReducer" element={<UseReducer/>}/>
+         <Route path="/Data_Store" element={<Data_Store/>}/>
+         <Route path="/Maintain_Data_Redux" element={<Maintain_Data_Redux/>}/>
+         <Route path="/Access_Data" element={<Access_Data/>}/>
+        
         
          
     </Routes>
