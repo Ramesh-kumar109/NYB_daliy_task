@@ -975,6 +975,14 @@ import UseReducer from './10-12-2026/UseReducer/UseReducer_method/UseReducer';
 import Data_Store from './10-12-2026/Global_State/Data_Store';
 import Maintain_Data_Redux from './10-12-2026/Redux/Redux_ToolKit_Method/Maintain_Data_Redux';
 import Access_Data from './10-12-2026/Redux/Redux_Toolkit_practice/Access_Data';
+import Parent from './14-12-2026/React.Memo()/Without_react_memo()/Parent';
+import Admin from './14-12-2026/React.Memo()/With_react_memo()/Admin';
+import UseMemo from './14-12-2026/useCallback()/Simple_Example/UseMemo';
+import Products from "./14-12-2026/useCallback()/Product_Example/Products"
+import UseCallback from './14-12-2026/useCallbacks()/useCallback_simple/UseCallback';
+import Simple_Examle from './14-12-2026/useCallbacks()/UseCallback_react_memo/Simple_Examle';
+import Manage_Lazy_Loading from './14-12-2026/LazyLoading()/Manage_Lazy_Loading';
+import Manage_Data_Code_Splitting from './14-12-2026/CodeSplitting/Manage_Data_Code_Splitting';
 
 
 
@@ -1008,7 +1016,15 @@ function App() {
       <Link to="/UseReducer">UseReducer</Link>{" || "}
       <Link to="/Data_Store">Data_Store</Link> {" || "}
       <Link to="/Maintain_Data_Redux">Maintain_Data_Redux</Link> {" || "}
-      <Link to="/Access_Data">Access_Data</Link>
+      <Link to="/Access_Data">Access_Data</Link> {" || "}
+      <Link to="/Parent">Parent</Link>{" || "}
+      <Link to="/Admin">Admin</Link>{" || "}
+      <Link to="/UseMemo">UseMemo</Link> {" || "}
+      <Link to="/Products">Products</Link> {" || "}
+      <Link to="/UseCallback">UseCallback</Link>{" || "}
+      <Link to="/Simple_Examle">Simple_Examle</Link>{" || "}
+      <Link to="/Manage_Lazy_Loading">Manage_Lazy_Loading</Link>{" || "}
+      <Link to="/Manage_Data_Code_Splitting">Manage_Data_Code_Splitting</Link>{" || "}
         
       
 
@@ -1049,6 +1065,15 @@ function App() {
          <Route path="/Data_Store" element={<Data_Store/>}/>
          <Route path="/Maintain_Data_Redux" element={<Maintain_Data_Redux/>}/>
          <Route path="/Access_Data" element={<Access_Data/>}/>
+         
+         <Route path="/Parent" element={<Parent />}/>
+         <Route path="/Admin" element={<Admin />}/>
+         <Route path="/UseMemo" element={<UseMemo/>}/>
+         <Route path="/Products" element={<Products/>}/>
+         <Route path="/UseCallback" element={<UseCallback/>}/>
+         <Route path="/Simple_Examle" element={<Simple_Examle/>}/>
+         <Route path="/Manage_Lazy_Loading" element={<Manage_Lazy_Loading/>}/>
+         <Route path="/Manage_Data_Code_Splitting" element={<Manage_Data_Code_Splitting/>}/>
         
         
          
