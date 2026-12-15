@@ -940,49 +940,179 @@
 // export default App;
 
 
-import {BrowserRouter,Routes,Route,Link} from 'react-router-dom'
-import Manga_Data from './07-12-2026/React_Router/React_navigation/Manga_Data'
-import Lazy_Loading from './07-12-2026/Lazy_Loading/Lazy_Loading';
-import Link_Paegs from './07-12-2026/React_Router/React_navigation/Link_Paegs';
-import Product from './07-12-2026/React_Router/Dynamic_Routes/using_ID/Product';
-import Employees from './07-12-2026/React_Router/Dynamic_Routes/Dynamic_Using_ID/Employees';
-import Home from './07-12-2026/React_Router/Dynamic_Routes/UseNavigation/Home';
-import About from './07-12-2026/React_Router/Dynamic_Routes/UseNavigation/About';
-import Contact from './07-12-2026/React_Router/Dynamic_Routes/UseNavigation/Contact';
-import Profile from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Profile';
-import Setting from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Setting';
-import Report from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Report';
-import Dashboard from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Dashboard';
-import Controlled_Components from './08-12-2026/Components/Controlled_Components/Controlled_Components';
-import Uncontrolled_Components from './08-12-2026/Components/UnControlled_Components/uncontrolled_Components';
-import Registration_Form from './08-12-2026/Form_Handling/Registration_Form';
-import Form_Register from './08-12-2026/Form_Validation/Form_Register';
-import Student_Register_form from './08-12-2026/Form_Validation/Student_Register_form';
-import Dynamic_Field from './08-12-2026/Dynamic_Form_Field/Dynamic_Field';
-import Get_Method from './09-12-2026/API_Calls/Get_Method';
-import Post_method from './09-12-2026/API_Calls/Post_method';
-import Patch_Method from './09-12-2026/API_Calls/Patch_Method';
-import Put_Method from './09-12-2026/API_Calls/Put_Method';
-import Delete_Method from './09-12-2026/API_Calls/Delete_Method';
-import Delete_Method_axios from './09-12-2026/API_Calls/Delete_Method_axios';
-import Query_Parameter from './09-12-2026/Query_Parameters/Query_Parameter';
-import Get_Error_Handling from './09-12-2026/Error_Handling/Get_Error_Handling';
-import Post_Error_Handling from './09-12-2026/Error_Handling/Post_Error_Handling';
-import Manage_Theme_Data from './10-12-2026/Context_API/Manage_Data';
-import Manage_Data from './10-12-2026/Context_API/Manage_Data';
-import Reducer from './10-12-2026/UseReducer/Reducer';
-import UseReducer from './10-12-2026/UseReducer/UseReducer_method/UseReducer';
-import Data_Store from './10-12-2026/Global_State/Data_Store';
-import Maintain_Data_Redux from './10-12-2026/Redux/Redux_ToolKit_Method/Maintain_Data_Redux';
-import Access_Data from './10-12-2026/Redux/Redux_Toolkit_practice/Access_Data';
-import Parent from './14-12-2026/React.Memo()/Without_react_memo()/Parent';
-import Admin from './14-12-2026/React.Memo()/With_react_memo()/Admin';
-import UseMemo from './14-12-2026/useCallback()/Simple_Example/UseMemo';
-import Products from "./14-12-2026/useCallback()/Product_Example/Products"
-import UseCallback from './14-12-2026/useCallbacks()/useCallback_simple/UseCallback';
-import Simple_Examle from './14-12-2026/useCallbacks()/UseCallback_react_memo/Simple_Examle';
-import Manage_Lazy_Loading from './14-12-2026/LazyLoading()/Manage_Lazy_Loading';
-import Manage_Data_Code_Splitting from './14-12-2026/CodeSplitting/Manage_Data_Code_Splitting';
+// import {BrowserRouter,Routes,Route,Link} from 'react-router-dom'
+// import Manga_Data from './07-12-2026/React_Router/React_navigation/Manga_Data'
+// import Lazy_Loading from './07-12-2026/Lazy_Loading/Lazy_Loading';
+// import Link_Paegs from './07-12-2026/React_Router/React_navigation/Link_Paegs';
+// import Product from './07-12-2026/React_Router/Dynamic_Routes/using_ID/Product';
+// import Employees from './07-12-2026/React_Router/Dynamic_Routes/Dynamic_Using_ID/Employees';
+// import Home from './07-12-2026/React_Router/Dynamic_Routes/UseNavigation/Home';
+// import About from './07-12-2026/React_Router/Dynamic_Routes/UseNavigation/About';
+// import Contact from './07-12-2026/React_Router/Dynamic_Routes/UseNavigation/Contact';
+// import Profile from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Profile';
+// import Setting from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Setting';
+// import Report from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Report';
+// import Dashboard from './07-12-2026/React_Router/Dynamic_Routes/Nested_Routes/Dashboard';
+// import Controlled_Components from './08-12-2026/Components/Controlled_Components/Controlled_Components';
+// import Uncontrolled_Components from './08-12-2026/Components/UnControlled_Components/uncontrolled_Components';
+// import Registration_Form from './08-12-2026/Form_Handling/Registration_Form';
+// import Form_Register from './08-12-2026/Form_Validation/Form_Register';
+// import Student_Register_form from './08-12-2026/Form_Validation/Student_Register_form';
+// import Dynamic_Field from './08-12-2026/Dynamic_Form_Field/Dynamic_Field';
+// import Get_Method from './09-12-2026/API_Calls/Get_Method';
+// import Post_method from './09-12-2026/API_Calls/Post_method';
+// import Patch_Method from './09-12-2026/API_Calls/Patch_Method';
+// import Put_Method from './09-12-2026/API_Calls/Put_Method';
+// import Delete_Method from './09-12-2026/API_Calls/Delete_Method';
+// import Delete_Method_axios from './09-12-2026/API_Calls/Delete_Method_axios';
+// import Query_Parameter from './09-12-2026/Query_Parameters/Query_Parameter';
+// import Get_Error_Handling from './09-12-2026/Error_Handling/Get_Error_Handling';
+// import Post_Error_Handling from './09-12-2026/Error_Handling/Post_Error_Handling';
+// import Manage_Theme_Data from './10-12-2026/Context_API/Manage_Data';
+// import Manage_Data from './10-12-2026/Context_API/Manage_Data';
+// import Reducer from './10-12-2026/UseReducer/Reducer';
+// import UseReducer from './10-12-2026/UseReducer/UseReducer_method/UseReducer';
+// import Data_Store from './10-12-2026/Global_State/Data_Store';
+// import Maintain_Data_Redux from './10-12-2026/Redux/Redux_ToolKit_Method/Maintain_Data_Redux';
+// import Access_Data from './10-12-2026/Redux/Redux_Toolkit_practice/Access_Data';
+// import Parent from './14-12-2026/React.Memo()/Without_react_memo()/Parent';
+// import Admin from './14-12-2026/React.Memo()/With_react_memo()/Admin';
+// import UseMemo from './14-12-2026/useCallback()/Simple_Example/UseMemo';
+// import Products from "./14-12-2026/useCallback()/Product_Example/Products"
+// import UseCallback from './14-12-2026/useCallbacks()/useCallback_simple/UseCallback';
+// import Simple_Examle from './14-12-2026/useCallbacks()/UseCallback_react_memo/Simple_Examle';
+// import Manage_Lazy_Loading from './14-12-2026/LazyLoading()/Manage_Lazy_Loading';
+// import Manage_Data_Code_Splitting from './14-12-2026/CodeSplitting/Manage_Data_Code_Splitting';
+
+
+
+// function App() {
+//   return (
+//     <>
+//     <BrowserRouter>
+      
+//       <Link to="/Lazy_Loading">Lazy_Loading</Link>{" || "}
+//       <Link to="/Manga_Data">Manga_Data</Link>{" || "}
+//       <Link to="/Link_paegs">Link_paegs</Link>  {" || "}
+//       <Link to="/Employees">Employees</Link>{" || "}
+//       <Link to="/Dashboard">DashBoard</Link>{" || "}
+//       <Link to="/Controlled_Components">Controlled_Components</Link>{" || "}
+//       <Link to="/UnControlled_Components">UnControlled_Components</Link>{" || "}
+//       <Link to="/Registration_Form">Registration_Form</Link>{" || "}
+//       <Link to="/Form_Register" >Form_Register</Link>{" || "}
+//       <Link to="/Student_Register_form">Student_Register_form</Link>{" || "}
+//       <Link to="/Dynamic_Field">Dynamic_Field</Link>{" || "}
+//       <Link to="/Get_Method">Get_Method</Link>{" || "}
+//       <Link to="Post_method">Post_method</Link>{" || "}
+//       <Link to="/Patch_Method">Patch_Method</Link>{" || "}
+//       <Link to="/Put_Method">Put_Method</Link>{" || "}
+//       <Link to="/Delete_Method">Delete_Method</Link>{" || "}
+//       <Link to="/Delete_Method_axios">Delete_Method_axios</Link>{" || "}
+//       <Link to="/Query_Parameter">Query_Parameter</Link>{" || "}
+//       <Link to="/Get_Error_Handling">Get_Error_Handling</Link>{" || "}
+//       <Link to="/Post_Error_Handling">Post_Error_Handling</Link>{" || "}
+//       <Link to="/Manage_Data">Manage_Data</Link> {" || "}
+//       <Link to="/Reducer">Reducer</Link>{" || "}
+//       <Link to="/UseReducer">UseReducer</Link>{" || "}
+//       <Link to="/Data_Store">Data_Store</Link> {" || "}
+//       <Link to="/Maintain_Data_Redux">Maintain_Data_Redux</Link> {" || "}
+//       <Link to="/Access_Data">Access_Data</Link> {" || "}
+//       <Link to="/Parent">Parent</Link>{" || "}
+//       <Link to="/Admin">Admin</Link>{" || "}
+//       <Link to="/UseMemo">UseMemo</Link> {" || "}
+//       <Link to="/Products">Products</Link> {" || "}
+//       <Link to="/UseCallback">UseCallback</Link>{" || "}
+//       <Link to="/Simple_Examle">Simple_Examle</Link>{" || "}
+//       <Link to="/Manage_Lazy_Loading">Manage_Lazy_Loading</Link>{" || "}
+//       <Link to="/Manage_Data_Code_Splitting">Manage_Data_Code_Splitting</Link>{" || "}
+        
+      
+
+     
+     
+//     <Routes>
+//           <Route path="/Lazy_Loading" element={<Lazy_Loading/>}/>
+//          <Route path="/Manga_Data" element={<Manga_Data/>}/>
+//          <Route path="/Link_Paegs/*" element={<Link_Paegs/>}/>
+        
+//          <Route path="/Product/:id" element={<Product/>}/>
+//          <Route path="/Employees/:id" element={<Employees/>}/>
+//          <Route path="/" element={<Home/>}/>
+//          <Route path="/About" element={<About/>}/>
+//          <Route path="/Contact" element={<Contact/>}/>
+//          <Route path="/Profile" element={<Profile/>}/>
+//          <Route path="/Setting" element={<Setting/>}/>
+//          <Route path="/Report" element={<Report/>}/>
+//          <Route path="/Dashboard" element={<Dashboard/>}/>
+//          <Route path="/Controlled_Components" element={<Controlled_Components/>}/>
+//          <Route path="/Uncontrolled_Components" element={<Uncontrolled_Components/>}/>
+//          <Route path="/Registration_Form" element={<Registration_Form/>}/>
+//          <Route path="/Form_Register" element={<Form_Register/>}/>
+//          <Route path="/Student_Register_form" element={<Student_Register_form/>}/>
+//          <Route path="/Dynamic_Field" element={<Dynamic_Field/>}/>
+//          <Route path="/Get_Method" element={<Get_Method/>}/>
+//          <Route path="Post_method" element={<Post_method/>}/>
+//          <Route path="/Patch_Method" element={<Patch_Method/>}/>
+//          <Route path="/Put_Method" element={<Put_Method/>}/>
+//          <Route path="/Delete_Method" element={<Delete_Method/>}/>
+//          <Route path="/Delete_Method_axios" element={<Delete_Method_axios/>}/>
+//          <Route path="/Query_Parameter" element={<Query_Parameter/>}/>
+//          <Route path="/Get_Error_Handling" element={<Get_Error_Handling/>}/>
+//          <Route path="/Post_Error_Handling" element={<Post_Error_Handling/>}/>
+//          <Route path="/Manage_Data" element={<Manage_Data/>}/>
+//          <Route path="/Reducer" element={<Reducer/>}/>
+//          <Route path="UseReducer" element={<UseReducer/>}/>
+//          <Route path="/Data_Store" element={<Data_Store/>}/>
+//          <Route path="/Maintain_Data_Redux" element={<Maintain_Data_Redux/>}/>
+//          <Route path="/Access_Data" element={<Access_Data/>}/>
+         
+//          <Route path="/Parent" element={<Parent />}/>
+//          <Route path="/Admin" element={<Admin />}/>
+//          <Route path="/UseMemo" element={<UseMemo/>}/>
+//          <Route path="/Products" element={<Products/>}/>
+//          <Route path="/UseCallback" element={<UseCallback/>}/>
+//          <Route path="/Simple_Examle" element={<Simple_Examle/>}/>
+//          <Route path="/Manage_Lazy_Loading" element={<Manage_Lazy_Loading/>}/>
+//          <Route path="/Manage_Data_Code_Splitting" element={<Manage_Data_Code_Splitting/>}/>
+        
+        
+         
+//     </Routes>
+//     </BrowserRouter>
+//     </>
+//   )
+// }
+
+// export default App;
+
+
+
+
+
+import { BrowserRouter, NavLink, Route, Routes } from 'react-router-dom'
+import Home_Page from './15-12-2026/React_Router/Home_Page'
+import About_page from './15-12-2026/React_Router/About_page'
+import Service_page from './15-12-2026/React_Router/Service_page'
+import "./App.css";
+import Maintain_display from './15-12-2026/Dynamic_Routes/maintain_display';
+import Home_Display from './15-12-2026/Dynamic_Routes/Home_Display';
+import Home_pages from './15-12-2026/Nested_Routes/Home_pages';
+import Settings_pages from './15-12-2026/Nested_Routes/Settings_pages';
+import Profile_pages from './15-12-2026/Nested_Routes/Profile_pages';
+import Dashboard_pages from './15-12-2026/Nested_Routes/Dashboard_pages';
+import Login_page from './15-12-2026/UseNavigate/Login_page';
+import Profile_Data_pages from './15-12-2026/UseNavigate/Profile_Data_pages';
+import User_page from './15-12-2026/UseNavigate/user_page';
+import Login from './15-12-2026/Protected_Routes/Login';
+import Protected_Route from './15-12-2026/Protected_Routes/Protected_Route';
+import Admin_Dashboard from './15-12-2026/Protected_Routes/Admin_Dashboard';
+import DashBoard from './15-12-2026/Protected_Routes/Protected_Route/DashBoard';
+import Page_Login from './15-12-2026/Protected_Routes/Protected_Route/Page_Login';
+import Protected_Board from './15-12-2026/Protected_Routes/Protected_Route/Protected_Board';
+import HOME from './15-12-2026/404_Pages/HOME';
+import About_service from './15-12-2026/404_Pages/About_service';
+import Error_Page from './15-12-2026/404_Pages/Error_Page';
+
 
 
 
@@ -990,94 +1120,49 @@ function App() {
   return (
     <>
     <BrowserRouter>
-      
-      <Link to="/Lazy_Loading">Lazy_Loading</Link>{" || "}
-      <Link to="/Manga_Data">Manga_Data</Link>{" || "}
-      <Link to="/Link_paegs">Link_paegs</Link>  {" || "}
-      <Link to="/Employees">Employees</Link>{" || "}
-      <Link to="/Dashboard">DashBoard</Link>{" || "}
-      <Link to="/Controlled_Components">Controlled_Components</Link>{" || "}
-      <Link to="/UnControlled_Components">UnControlled_Components</Link>{" || "}
-      <Link to="/Registration_Form">Registration_Form</Link>{" || "}
-      <Link to="/Form_Register" >Form_Register</Link>{" || "}
-      <Link to="/Student_Register_form">Student_Register_form</Link>{" || "}
-      <Link to="/Dynamic_Field">Dynamic_Field</Link>{" || "}
-      <Link to="/Get_Method">Get_Method</Link>{" || "}
-      <Link to="Post_method">Post_method</Link>{" || "}
-      <Link to="/Patch_Method">Patch_Method</Link>{" || "}
-      <Link to="/Put_Method">Put_Method</Link>{" || "}
-      <Link to="/Delete_Method">Delete_Method</Link>{" || "}
-      <Link to="/Delete_Method_axios">Delete_Method_axios</Link>{" || "}
-      <Link to="/Query_Parameter">Query_Parameter</Link>{" || "}
-      <Link to="/Get_Error_Handling">Get_Error_Handling</Link>{" || "}
-      <Link to="/Post_Error_Handling">Post_Error_Handling</Link>{" || "}
-      <Link to="/Manage_Data">Manage_Data</Link> {" || "}
-      <Link to="/Reducer">Reducer</Link>{" || "}
-      <Link to="/UseReducer">UseReducer</Link>{" || "}
-      <Link to="/Data_Store">Data_Store</Link> {" || "}
-      <Link to="/Maintain_Data_Redux">Maintain_Data_Redux</Link> {" || "}
-      <Link to="/Access_Data">Access_Data</Link> {" || "}
-      <Link to="/Parent">Parent</Link>{" || "}
-      <Link to="/Admin">Admin</Link>{" || "}
-      <Link to="/UseMemo">UseMemo</Link> {" || "}
-      <Link to="/Products">Products</Link> {" || "}
-      <Link to="/UseCallback">UseCallback</Link>{" || "}
-      <Link to="/Simple_Examle">Simple_Examle</Link>{" || "}
-      <Link to="/Manage_Lazy_Loading">Manage_Lazy_Loading</Link>{" || "}
-      <Link to="/Manage_Data_Code_Splitting">Manage_Data_Code_Splitting</Link>{" || "}
-        
-      
+       <nav>
+       <NavLink to="/Home_Page">Home_Page</NavLink>{" || "}
+       <NavLink to="/About_page">About_page</NavLink>{" || "}
+       <NavLink to="/Service_page">Service_page</NavLink>{" || "}
+       <NavLink to="/Maintain_display">Maintain_display</NavLink>{" || "}
+       <NavLink to="/Dashboard_pages">Dashboard_pages</NavLink>{" || "}
+       <NavLink to="/Login_Page" >Login_page</NavLink>{" || "}
+       <NavLink to="/Login">Login</NavLink>{" || "}
+       <NavLink to="/Admin_Dashboard">Admin_Dashboard</NavLink>{" || "}
+       <NavLink to="/Page_Login">Page_Login</NavLink> {" || "}
+       <NavLink to="Dashboard">DashBoard</NavLink> {" || "}
+       <NavLink to="/HOME">HOME</NavLink>{" || "}
+      <NavLink to="/About_service">About_service</NavLink>{" || "}
+       <NavLink to="/Error_Page">Error_page</NavLink>{" || "}
+
 
      
-     
-    <Routes>
-          <Route path="/Lazy_Loading" element={<Lazy_Loading/>}/>
-         <Route path="/Manga_Data" element={<Manga_Data/>}/>
-         <Route path="/Link_Paegs/*" element={<Link_Paegs/>}/>
-        
-         <Route path="/Product/:id" element={<Product/>}/>
-         <Route path="/Employees/:id" element={<Employees/>}/>
-         <Route path="/" element={<Home/>}/>
-         <Route path="/About" element={<About/>}/>
-         <Route path="/Contact" element={<Contact/>}/>
-         <Route path="/Profile" element={<Profile/>}/>
-         <Route path="/Setting" element={<Setting/>}/>
-         <Route path="/Report" element={<Report/>}/>
-         <Route path="/Dashboard" element={<Dashboard/>}/>
-         <Route path="/Controlled_Components" element={<Controlled_Components/>}/>
-         <Route path="/Uncontrolled_Components" element={<Uncontrolled_Components/>}/>
-         <Route path="/Registration_Form" element={<Registration_Form/>}/>
-         <Route path="/Form_Register" element={<Form_Register/>}/>
-         <Route path="/Student_Register_form" element={<Student_Register_form/>}/>
-         <Route path="/Dynamic_Field" element={<Dynamic_Field/>}/>
-         <Route path="/Get_Method" element={<Get_Method/>}/>
-         <Route path="Post_method" element={<Post_method/>}/>
-         <Route path="/Patch_Method" element={<Patch_Method/>}/>
-         <Route path="/Put_Method" element={<Put_Method/>}/>
-         <Route path="/Delete_Method" element={<Delete_Method/>}/>
-         <Route path="/Delete_Method_axios" element={<Delete_Method_axios/>}/>
-         <Route path="/Query_Parameter" element={<Query_Parameter/>}/>
-         <Route path="/Get_Error_Handling" element={<Get_Error_Handling/>}/>
-         <Route path="/Post_Error_Handling" element={<Post_Error_Handling/>}/>
-         <Route path="/Manage_Data" element={<Manage_Data/>}/>
-         <Route path="/Reducer" element={<Reducer/>}/>
-         <Route path="UseReducer" element={<UseReducer/>}/>
-         <Route path="/Data_Store" element={<Data_Store/>}/>
-         <Route path="/Maintain_Data_Redux" element={<Maintain_Data_Redux/>}/>
-         <Route path="/Access_Data" element={<Access_Data/>}/>
-         
-         <Route path="/Parent" element={<Parent />}/>
-         <Route path="/Admin" element={<Admin />}/>
-         <Route path="/UseMemo" element={<UseMemo/>}/>
-         <Route path="/Products" element={<Products/>}/>
-         <Route path="/UseCallback" element={<UseCallback/>}/>
-         <Route path="/Simple_Examle" element={<Simple_Examle/>}/>
-         <Route path="/Manage_Lazy_Loading" element={<Manage_Lazy_Loading/>}/>
-         <Route path="/Manage_Data_Code_Splitting" element={<Manage_Data_Code_Splitting/>}/>
-        
-        
-         
-    </Routes>
+
+       </nav>
+     <Routes>
+      
+      <Route path="/Home_Page" element={<Home_Page/>}/>
+      <Route path="/About_page" element={<About_page/>}/>
+      <Route path="/Service_page" element={<Service_page/>}/>
+      <Route path="/Home_Display" element={<Home_Display/>}/>
+      <Route path="/Maintain_display/:id" element={<Maintain_display/>}/>
+
+      <Route path="/Home_pages" element={<Home_pages/>}/>
+      <Route path="/Settings_pages" element={<Settings_pages/>}/>
+      <Route path="/Profile_pages" element={<Profile_pages/>}/>
+      <Route path="/Dashboard_pages" element={<Dashboard_pages/>}/>
+      <Route path="/Login_page" element={<Login_page/>}/>
+      <Route path="/Profile_Data_pages" element={<Profile_Data_pages/>}/>
+      <Route path="/User_page" element={<User_page/>}/>
+      <Route path="/Login" element={<Login/>}/>
+      <Route path="/Admin_Dashboard" element={<Protected_Route><Admin_Dashboard/> </Protected_Route>}/>
+      <Route path="/Page_Login" element={<Page_Login/>}/>
+      <Route path="/DashBoard" element={<Protected_Board> <DashBoard/> </Protected_Board>}/>
+      <Route path="/HOME" element={<HOME/>}/>
+      <Route path="/About_service" element={<About_service/>}/>
+      <Route path="*" element={<Error_Page/>}/>
+
+     </Routes>
     </BrowserRouter>
     </>
   )
