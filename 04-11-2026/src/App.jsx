@@ -1112,6 +1112,14 @@ import Protected_Board from './15-12-2026/Protected_Routes/Protected_Route/Prote
 import HOME from './15-12-2026/404_Pages/HOME';
 import About_service from './15-12-2026/404_Pages/About_service';
 import Error_Page from './15-12-2026/404_Pages/Error_Page';
+import Controlled_Components from './17-12-2026/Controlled_Components/Controlled_Components';
+import Uncontrolled_Components from './17-12-2026/UnControlled_Components/Uncontrolled_Components';
+import User_Registration_Handling from './17-12-2026/Form_Handling/User_Registration_Handling';
+import User_Registration_Validation from './17-12-2026/Form_Validaton/User_Registration_Validation';
+import Dynamic_Form_Field from './17-12-2026/Dynamic_Form_Field/Dynamic_Form_Field';
+import User_Registration_form_Handling from './17-12-2026/Form_Handling/User_Registration_form_Handling';
+import User_Registration_Form_validation from './17-12-2026/Form_Validaton/User_Registration_Form_validation';
+import Dynamic_Form_Field_handling from './17-12-2026/Dynamic_Form_Field/Dynamic_Form_Field_handling';
 
 
 
@@ -1132,8 +1140,17 @@ function App() {
        <NavLink to="/Page_Login">Page_Login</NavLink> {" || "}
        <NavLink to="Dashboard">DashBoard</NavLink> {" || "}
        <NavLink to="/HOME">HOME</NavLink>{" || "}
-      <NavLink to="/About_service">About_service</NavLink>{" || "}
+       <NavLink to="/About_service">About_service</NavLink>{" || "}
        <NavLink to="/Error_Page">Error_page</NavLink>{" || "}
+       <NavLink to="/Controlled_Components">Controlled_Components</NavLink>{" || "}
+       <NavLink to="/Uncontrolled_Components">Uncontrolled_Components</NavLink>{" || "}
+       <NavLink to="/User_Registration_Handling">User_Registration_Handling</NavLink>{" || "}
+       <NavLink to="/User_Registration_Validation">User_Registration_Validation</NavLink>{" || "}
+       <NavLink to="/Dynamic_Form_Field">Dynamic_Form_Field</NavLink>{" || "}
+       <NavLink to="/User_Registration_form_Handling">User_Registration_form_Handling</NavLink>{" || "}
+       <NavLink to="/User_Registration_Form_validation">User_Registration_Form_validation</NavLink>{" || "}
+       <NavLink to="/Dynamic_Form_Field_handling">Dynamic_Form_Field_handling</NavLink>{" || "}
+
 
 
      
@@ -1161,6 +1178,16 @@ function App() {
       <Route path="/HOME" element={<HOME/>}/>
       <Route path="/About_service" element={<About_service/>}/>
       <Route path="*" element={<Error_Page/>}/>
+
+      <Route path="/Controlled_Components" element={<Controlled_Components/>}/>
+      <Route path="/Uncontrolled_Components" element={<Uncontrolled_Components/>}/>
+      <Route path="/User_Registration_Handling" element={<User_Registration_Handling/>}/>
+      <Route path="/User_Registration_Validation" element={<User_Registration_Validation/>}/>
+      <Route path="/Dynamic_Form_Field" element={<Dynamic_Form_Field/>}/>
+      <Route path="/User_Registration_form_Handling" element={<User_Registration_form_Handling/>}/>
+      <Route path="/User_Registration_Form_validation" element={<User_Registration_Form_validation/>}/>
+      <Route path="/Dynamic_Form_Field_handling" element={<Dynamic_Form_Field_handling/>}/>
+
 
      </Routes>
     </BrowserRouter>
