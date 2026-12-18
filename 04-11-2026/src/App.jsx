@@ -1120,6 +1120,18 @@ import Dynamic_Form_Field from './17-12-2026/Dynamic_Form_Field/Dynamic_Form_Fie
 import User_Registration_form_Handling from './17-12-2026/Form_Handling/User_Registration_form_Handling';
 import User_Registration_Form_validation from './17-12-2026/Form_Validaton/User_Registration_Form_validation';
 import Dynamic_Form_Field_handling from './17-12-2026/Dynamic_Form_Field/Dynamic_Form_Field_handling';
+import GET_Method from './18-12-2026/Fetch_API/GET_Method';
+import Post_Method from './18-12-2026/Fetch_API/Post_Method';
+import Put_Method from './18-12-2026/Fetch_API/Put_Method';
+import Patch_Method from './18-12-2026/Fetch_API/Patch_Method';
+import Delete_Method from "./18-12-2026/Fetch_API/Delete_Method"
+import Get_API_Response from './18-12-2026/API_Response_Handling/Get_API_Response';
+import Get_method_axios from './18-12-2026/Error_Handling/Get_method_axios';
+import Post_method_axios from './18-12-2026/Error_Handling/Post_method_axios';
+import Put_mathod_axios from './18-12-2026/Error_Handling/Put_mathod_axios';
+import Delete_method_Axios from './18-12-2026/Error_Handling/Delete_method_Axios';
+import Query_parameter from './18-12-2026/Query_parameter/Query_parameter';
+
 
 
 
@@ -1150,6 +1162,18 @@ function App() {
        <NavLink to="/User_Registration_form_Handling">User_Registration_form_Handling</NavLink>{" || "}
        <NavLink to="/User_Registration_Form_validation">User_Registration_Form_validation</NavLink>{" || "}
        <NavLink to="/Dynamic_Form_Field_handling">Dynamic_Form_Field_handling</NavLink>{" || "}
+       <NavLink to="/GET_Method">GET_Method</NavLink>{" || "}
+       <NavLink to="/Post_Method">Post_Method</NavLink>{" || "}
+       <NavLink to="/Put_Method">Put_method</NavLink>{" || "}
+       <NavLink to="/Patch_Method">Patch_Method</NavLink>{" || "}
+       <NavLink to="/Delete_Method">Delete_Method</NavLink> {" || "}
+       <NavLink to="/Get_API_Response">Get_API_Response</NavLink>{" || "}
+       <NavLink to="/Get_method_axios">Get_method_axios</NavLink>{" || "}
+       <NavLink to="/Post_method_axios">Post_method_axios</NavLink>{" || "}
+       <NavLink to="/Put_mathod_axios">Put_mathod_axios</NavLink>{" || "}
+       <NavLink to="/Delete_method_Axios">Delete_method_Axios</NavLink>{" || "}
+       <NavLink to="/Query_parameter">Query_parameter</NavLink>{" || "}
+
 
 
 
@@ -1187,6 +1211,18 @@ function App() {
       <Route path="/User_Registration_form_Handling" element={<User_Registration_form_Handling/>}/>
       <Route path="/User_Registration_Form_validation" element={<User_Registration_Form_validation/>}/>
       <Route path="/Dynamic_Form_Field_handling" element={<Dynamic_Form_Field_handling/>}/>
+      <Route path="/GET_Method" element={<GET_Method/>}/>
+      <Route path="/Post_Method" element={<Post_Method/>}/>
+      <Route path="Put_Method" element={<Put_Method/>}/>
+      <Route path="/Patch_Method" element={<Patch_Method/>}/>
+      <Route path="/Delete_Method" element={<Delete_Method/>}/>
+      <Route path="/Get_API_Response" element={<Get_API_Response/>}/>
+      <Route path="/Get_method_axios" element={<Get_method_axios/>}/>
+      <Route path="/Post_method_axios" element={<Post_method_axios/>}/>
+      <Route path="/Put_mathod_axios" element={<Put_mathod_axios/>}/>
+      <Route path="/Delete_method_Axios" element={<Delete_method_Axios/>}/>
+      <Route path="/Query_parameter" element={<Query_parameter/>}/>
+      
 
 
      </Routes>
